@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:46:08.793Z",
+  "generatedAt": "2026-11-29T03:56:35.633Z",
   "source": "https://www.eveonline.com/api/warzone/insurgency",
   "hubs": [
     {
@@ -29,10 +29,10 @@
     }
   ],
   "stats": {
-    "systems": 21,
+    "systems": 22,
     "lawlessNow": 7,
-    "cachedDistancesReused": 95,
-    "routeCalculatedNow": 10,
+    "cachedDistancesReused": 105,
+    "routeCalculatedNow": 5,
     "routeErrors": 0
   },
   "systems": [
@@ -48,8 +48,8 @@
       "isFob": true,
       "fobOriginId": 30002095,
       "fobOriginName": "Eszur",
-      "corruptionPercentage": 8,
-      "corruptionState": 0,
+      "corruptionPercentage": 13.25,
+      "corruptionState": 1,
       "corruptionDate": null,
       "suppressionPercentage": 0.25,
       "suppressionState": 0,
@@ -102,10 +102,10 @@
       "isFob": false,
       "fobOriginId": 30002095,
       "fobOriginName": "Eszur",
-      "corruptionPercentage": 22.75,
-      "corruptionState": 2,
+      "corruptionPercentage": 46.5,
+      "corruptionState": 3,
       "corruptionDate": null,
-      "suppressionPercentage": 0,
+      "suppressionPercentage": 0.25,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -156,8 +156,8 @@
       "isFob": false,
       "fobOriginId": 30002095,
       "fobOriginName": "Eszur",
-      "corruptionPercentage": 15.75,
-      "corruptionState": 1,
+      "corruptionPercentage": 22,
+      "corruptionState": 2,
       "corruptionDate": null,
       "suppressionPercentage": 0,
       "suppressionState": 0,
@@ -213,7 +213,7 @@
       "corruptionPercentage": 6.75,
       "corruptionState": 0,
       "corruptionDate": null,
-      "suppressionPercentage": 1.25,
+      "suppressionPercentage": 2.75,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -253,6 +253,60 @@
       }
     },
     {
+      "id": 30002092,
+      "name": "Sirekur",
+      "sec": "Low-Sec",
+      "security": 0.311342102856222,
+      "faction": "angels",
+      "campaignId": 179,
+      "campaignState": "ACTIVE",
+      "isLawless": false,
+      "isFob": false,
+      "fobOriginId": 30002095,
+      "fobOriginName": "Eszur",
+      "corruptionPercentage": 0,
+      "corruptionState": 0,
+      "corruptionDate": null,
+      "suppressionPercentage": 0,
+      "suppressionState": 0,
+      "suppressionDate": null,
+      "lawlessAgeDays": null,
+      "lawlessAgeLabel": "-",
+      "distances": {
+        "dodixie": {
+          "hubId": 30002659,
+          "hubName": "Dodixie",
+          "jumps": 9
+        },
+        "rens": {
+          "hubId": 30002510,
+          "hubName": "Rens",
+          "jumps": 7
+        },
+        "hek": {
+          "hubId": 30002053,
+          "hubName": "Hek",
+          "jumps": 6
+        },
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
+          "jumps": 15
+        },
+        "amarr": {
+          "hubId": 30002187,
+          "hubName": "Amarr",
+          "jumps": 11
+        }
+      },
+      "routeErrors": {},
+      "nearestHub": {
+        "hubId": 30002053,
+        "hubName": "Hek",
+        "jumps": 6
+      }
+    },
+    {
       "id": 30002539,
       "name": "Siseide",
       "sec": "Low-Sec",
@@ -264,7 +318,7 @@
       "isFob": false,
       "fobOriginId": 30002095,
       "fobOriginName": "Eszur",
-      "corruptionPercentage": 7.75,
+      "corruptionPercentage": 8.5,
       "corruptionState": 0,
       "corruptionDate": null,
       "suppressionPercentage": 0.25,
@@ -318,11 +372,11 @@
       "isFob": false,
       "fobOriginId": 30002809,
       "fobOriginName": "Sujarento",
-      "corruptionPercentage": 52.75,
+      "corruptionPercentage": 57.48,
       "corruptionState": 3,
       "corruptionDate": null,
-      "suppressionPercentage": 39.5,
-      "suppressionState": 2,
+      "suppressionPercentage": 46.25,
+      "suppressionState": 3,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
@@ -375,11 +429,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-11-27T20:37:37.253Z",
-      "suppressionPercentage": 10.5,
+      "suppressionPercentage": 13.75,
       "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 3h",
+      "lawlessAgeLabel": "1d 7h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -426,10 +480,10 @@
       "isFob": false,
       "fobOriginId": 30002809,
       "fobOriginName": "Sujarento",
-      "corruptionPercentage": 10,
+      "corruptionPercentage": 11.5,
       "corruptionState": 1,
       "corruptionDate": null,
-      "suppressionPercentage": 2,
+      "suppressionPercentage": 5.5,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -480,10 +534,10 @@
       "isFob": false,
       "fobOriginId": 30002809,
       "fobOriginName": "Sujarento",
-      "corruptionPercentage": 53.35,
+      "corruptionPercentage": 63.85,
       "corruptionState": 3,
       "corruptionDate": null,
-      "suppressionPercentage": 71.5,
+      "suppressionPercentage": 73,
       "suppressionState": 4,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -534,15 +588,20 @@
       "isFob": false,
       "fobOriginId": 30002809,
       "fobOriginName": "Sujarento",
-      "corruptionPercentage": 0.5,
+      "corruptionPercentage": 2.75,
       "corruptionState": 0,
       "corruptionDate": null,
-      "suppressionPercentage": 0.25,
+      "suppressionPercentage": 0.75,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
       "distances": {
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
+          "jumps": 6
+        },
         "amarr": {
           "hubId": 30002187,
           "hubName": "Amarr",
@@ -553,20 +612,15 @@
           "hubName": "Dodixie",
           "jumps": 9
         },
-        "rens": {
-          "hubId": 30002510,
-          "hubName": "Rens",
-          "jumps": 18
-        },
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 6
-        },
         "hek": {
           "hubId": 30002053,
           "hubName": "Hek",
           "jumps": 14
+        },
+        "rens": {
+          "hubId": 30002510,
+          "hubName": "Rens",
+          "jumps": 18
         }
       },
       "routeErrors": {},
@@ -588,8 +642,8 @@
       "isFob": false,
       "fobOriginId": 30002809,
       "fobOriginName": "Sujarento",
-      "corruptionPercentage": 16.5,
-      "corruptionState": 1,
+      "corruptionPercentage": 31.25,
+      "corruptionState": 2,
       "corruptionDate": null,
       "suppressionPercentage": 10.5,
       "suppressionState": 1,
@@ -642,11 +696,11 @@
       "isFob": false,
       "fobOriginId": 30002809,
       "fobOriginName": "Sujarento",
-      "corruptionPercentage": 42.5,
+      "corruptionPercentage": 46.5,
       "corruptionState": 3,
       "corruptionDate": null,
-      "suppressionPercentage": 6.5,
-      "suppressionState": 0,
+      "suppressionPercentage": 14.75,
+      "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
@@ -703,7 +757,7 @@
       "suppressionState": 3,
       "suppressionDate": null,
       "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "17h",
+      "lawlessAgeLabel": "22h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -750,8 +804,8 @@
       "isFob": false,
       "fobOriginId": 30002809,
       "fobOriginName": "Sujarento",
-      "corruptionPercentage": 12.25,
-      "corruptionState": 1,
+      "corruptionPercentage": 28,
+      "corruptionState": 2,
       "corruptionDate": null,
       "suppressionPercentage": 5.25,
       "suppressionState": 0,
@@ -807,11 +861,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-11-27T17:01:59.329Z",
-      "suppressionPercentage": 7,
+      "suppressionPercentage": 9.75,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 6h",
+      "lawlessAgeLabel": "1d 10h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -865,7 +919,7 @@
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "3h",
+      "lawlessAgeLabel": "7h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -912,7 +966,7 @@
       "isFob": false,
       "fobOriginId": 30002809,
       "fobOriginName": "Sujarento",
-      "corruptionPercentage": 0,
+      "corruptionPercentage": 2.25,
       "corruptionState": 0,
       "corruptionDate": null,
       "suppressionPercentage": 0,
@@ -921,25 +975,25 @@
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
       "distances": {
-        "dodixie": {
-          "hubId": 30002659,
-          "hubName": "Dodixie",
-          "jumps": 9
-        },
         "jita": {
           "hubId": 30000142,
           "hubName": "Jita",
           "jumps": 7
         },
-        "hek": {
-          "hubId": 30002053,
-          "hubName": "Hek",
-          "jumps": 15
-        },
         "amarr": {
           "hubId": 30002187,
           "hubName": "Amarr",
           "jumps": 16
+        },
+        "dodixie": {
+          "hubId": 30002659,
+          "hubName": "Dodixie",
+          "jumps": 9
+        },
+        "hek": {
+          "hubId": 30002053,
+          "hubName": "Hek",
+          "jumps": 15
         },
         "rens": {
           "hubId": 30002510,
@@ -966,11 +1020,11 @@
       "isFob": false,
       "fobOriginId": 30002809,
       "fobOriginName": "Sujarento",
-      "corruptionPercentage": 47.25,
+      "corruptionPercentage": 52.5,
       "corruptionState": 3,
       "corruptionDate": null,
-      "suppressionPercentage": 9,
-      "suppressionState": 0,
+      "suppressionPercentage": 12.25,
+      "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
@@ -1023,11 +1077,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-11-27T12:13:19.322Z",
-      "suppressionPercentage": 13,
+      "suppressionPercentage": 14.5,
       "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 11h",
+      "lawlessAgeLabel": "1d 15h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1081,7 +1135,7 @@
       "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "6h",
+      "lawlessAgeLabel": "10h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1135,7 +1189,7 @@
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "7h",
+      "lawlessAgeLabel": "11h",
       "distances": {
         "jita": {
           "hubId": 30000142,
