@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:10:55.037Z",
+  "generatedAt": "2026-12-01T01:53:55.771Z",
   "source": "https://www.eveonline.com/api/warzone/insurgency",
   "hubs": [
     {
@@ -31,8 +31,8 @@
   "stats": {
     "systems": 30,
     "lawlessNow": 15,
-    "cachedDistancesReused": 135,
-    "routeCalculatedNow": 15,
+    "cachedDistancesReused": 150,
+    "routeCalculatedNow": 0,
     "routeErrors": 0
   },
   "systems": [
@@ -48,34 +48,34 @@
       "isFob": false,
       "fobOriginId": 30002095,
       "fobOriginName": "Eszur",
-      "corruptionPercentage": 5.25,
-      "corruptionState": 0,
+      "corruptionPercentage": 10.25,
+      "corruptionState": 1,
       "corruptionDate": null,
-      "suppressionPercentage": 1.5,
+      "suppressionPercentage": 4.5,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
       "distances": {
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
-          "jumps": 11
-        },
         "jita": {
           "hubId": 30000142,
           "hubName": "Jita",
           "jumps": 13
         },
-        "hek": {
-          "hubId": 30002053,
-          "hubName": "Hek",
-          "jumps": 4
+        "amarr": {
+          "hubId": 30002187,
+          "hubName": "Amarr",
+          "jumps": 11
         },
         "dodixie": {
           "hubId": 30002659,
           "hubName": "Dodixie",
           "jumps": 9
+        },
+        "hek": {
+          "hubId": 30002053,
+          "hubName": "Hek",
+          "jumps": 4
         },
         "rens": {
           "hubId": 30002510,
@@ -102,10 +102,10 @@
       "isFob": false,
       "fobOriginId": 30002095,
       "fobOriginName": "Eszur",
-      "corruptionPercentage": 0.75,
+      "corruptionPercentage": 4.5,
       "corruptionState": 0,
       "corruptionDate": null,
-      "suppressionPercentage": 0,
+      "suppressionPercentage": 4.25,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -156,8 +156,8 @@
       "isFob": false,
       "fobOriginId": 30002095,
       "fobOriginName": "Eszur",
-      "corruptionPercentage": 3.5,
-      "corruptionState": 0,
+      "corruptionPercentage": 15.5,
+      "corruptionState": 1,
       "corruptionDate": null,
       "suppressionPercentage": 4.25,
       "suppressionState": 0,
@@ -210,8 +210,8 @@
       "isFob": true,
       "fobOriginId": 30002095,
       "fobOriginName": "Eszur",
-      "corruptionPercentage": 64,
-      "corruptionState": 3,
+      "corruptionPercentage": 98,
+      "corruptionState": 4,
       "corruptionDate": null,
       "suppressionPercentage": 3.75,
       "suppressionState": 0,
@@ -267,11 +267,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-11-29T18:15:44.947Z",
-      "suppressionPercentage": 0.75,
+      "suppressionPercentage": 2.75,
       "suppressionState": 0,
       "suppressionDate": null,
-      "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "17h",
+      "lawlessAgeDays": 1,
+      "lawlessAgeLabel": "1d 7h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -325,7 +325,7 @@
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "0h",
+      "lawlessAgeLabel": "14h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -372,15 +372,20 @@
       "isFob": false,
       "fobOriginId": 30002095,
       "fobOriginName": "Eszur",
-      "corruptionPercentage": 0.25,
-      "corruptionState": 0,
+      "corruptionPercentage": 12.5,
+      "corruptionState": 1,
       "corruptionDate": null,
-      "suppressionPercentage": 0,
+      "suppressionPercentage": 1.75,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
       "distances": {
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
+          "jumps": 12
+        },
         "amarr": {
           "hubId": 30002187,
           "hubName": "Amarr",
@@ -400,11 +405,6 @@
           "hubId": 30002510,
           "hubName": "Rens",
           "jumps": 8
-        },
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 12
         }
       },
       "routeErrors": {},
@@ -426,10 +426,10 @@
       "isFob": false,
       "fobOriginId": 30002095,
       "fobOriginName": "Eszur",
-      "corruptionPercentage": 22.5,
+      "corruptionPercentage": 34.25,
       "corruptionState": 2,
       "corruptionDate": null,
-      "suppressionPercentage": 28,
+      "suppressionPercentage": 34.5,
       "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -480,8 +480,8 @@
       "isFob": false,
       "fobOriginId": 30002095,
       "fobOriginName": "Eszur",
-      "corruptionPercentage": 46.25,
-      "corruptionState": 3,
+      "corruptionPercentage": 79.5,
+      "corruptionState": 4,
       "corruptionDate": null,
       "suppressionPercentage": 0.5,
       "suppressionState": 0,
@@ -534,8 +534,8 @@
       "isFob": false,
       "fobOriginId": 30002095,
       "fobOriginName": "Eszur",
-      "corruptionPercentage": 61.5,
-      "corruptionState": 3,
+      "corruptionPercentage": 86,
+      "corruptionState": 4,
       "corruptionDate": null,
       "suppressionPercentage": 0,
       "suppressionState": 0,
@@ -588,10 +588,10 @@
       "isFob": false,
       "fobOriginId": 30002095,
       "fobOriginName": "Eszur",
-      "corruptionPercentage": 42.75,
+      "corruptionPercentage": 63.75,
       "corruptionState": 3,
       "corruptionDate": null,
-      "suppressionPercentage": 4.25,
+      "suppressionPercentage": 7.75,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -756,8 +756,8 @@
       "suppressionPercentage": 18,
       "suppressionState": 1,
       "suppressionDate": null,
-      "lawlessAgeDays": 2,
-      "lawlessAgeLabel": "2d 15h",
+      "lawlessAgeDays": 3,
+      "lawlessAgeLabel": "3d 5h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -865,7 +865,7 @@
       "suppressionState": 4,
       "suppressionDate": null,
       "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "3h",
+      "lawlessAgeLabel": "17h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1027,7 +1027,7 @@
       "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "2h",
+      "lawlessAgeLabel": "15h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1081,7 +1081,7 @@
       "suppressionState": 3,
       "suppressionDate": null,
       "lawlessAgeDays": 2,
-      "lawlessAgeLabel": "2d 6h",
+      "lawlessAgeLabel": "2d 20h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1188,8 +1188,8 @@
       "suppressionPercentage": 12.5,
       "suppressionState": 1,
       "suppressionDate": null,
-      "lawlessAgeDays": 2,
-      "lawlessAgeLabel": "2d 19h",
+      "lawlessAgeDays": 3,
+      "lawlessAgeLabel": "3d 8h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1296,8 +1296,8 @@
       "suppressionPercentage": 13,
       "suppressionState": 1,
       "suppressionDate": null,
-      "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 15h",
+      "lawlessAgeDays": 2,
+      "lawlessAgeLabel": "2d 5h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1405,7 +1405,7 @@
       "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "3h",
+      "lawlessAgeLabel": "17h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1458,8 +1458,8 @@
       "suppressionPercentage": 16.75,
       "suppressionState": 1,
       "suppressionDate": null,
-      "lawlessAgeDays": 2,
-      "lawlessAgeLabel": "2d 23h",
+      "lawlessAgeDays": 3,
+      "lawlessAgeLabel": "3d 13h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1512,8 +1512,8 @@
       "suppressionPercentage": 41.5,
       "suppressionState": 3,
       "suppressionDate": null,
-      "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 19h",
+      "lawlessAgeDays": 2,
+      "lawlessAgeLabel": "2d 8h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1566,8 +1566,8 @@
       "suppressionPercentage": 1.5,
       "suppressionState": 0,
       "suppressionDate": null,
-      "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 19h",
+      "lawlessAgeDays": 2,
+      "lawlessAgeLabel": "2d 9h",
       "distances": {
         "jita": {
           "hubId": 30000142,
