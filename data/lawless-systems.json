@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:54:48.577Z",
+  "generatedAt": "2026-12-05T00:16:19.495Z",
   "source": "https://www.eveonline.com/api/warzone/insurgency",
   "hubs": [
     {
@@ -29,9 +29,9 @@
     }
   ],
   "stats": {
-    "systems": 32,
-    "lawlessNow": 16,
-    "cachedDistancesReused": 150,
+    "systems": 34,
+    "lawlessNow": 19,
+    "cachedDistancesReused": 160,
     "routeCalculatedNow": 10,
     "routeErrors": 0
   },
@@ -55,7 +55,7 @@
       "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 5h",
+      "lawlessAgeLabel": "1d 11h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -217,7 +217,7 @@
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 2,
-      "lawlessAgeLabel": "2d 4h",
+      "lawlessAgeLabel": "2d 11h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -271,7 +271,7 @@
       "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": 3,
-      "lawlessAgeLabel": "3d 15h",
+      "lawlessAgeLabel": "3d 21h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -321,7 +321,7 @@
       "corruptionPercentage": 5.5,
       "corruptionState": 1,
       "corruptionDate": null,
-      "suppressionPercentage": 15.5,
+      "suppressionPercentage": 15.75,
       "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -378,8 +378,8 @@
       "suppressionPercentage": 12,
       "suppressionState": 1,
       "suppressionDate": null,
-      "lawlessAgeDays": 4,
-      "lawlessAgeLabel": "4d 23h",
+      "lawlessAgeDays": 5,
+      "lawlessAgeLabel": "5d 6h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -433,7 +433,7 @@
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 4,
-      "lawlessAgeLabel": "4d 6h",
+      "lawlessAgeLabel": "4d 12h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -486,8 +486,8 @@
       "suppressionPercentage": 7.75,
       "suppressionState": 0,
       "suppressionDate": null,
-      "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 21h",
+      "lawlessAgeDays": 2,
+      "lawlessAgeLabel": "2d 4h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -540,8 +540,8 @@
       "suppressionPercentage": 81.75,
       "suppressionState": 4,
       "suppressionDate": null,
-      "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "18h",
+      "lawlessAgeDays": 1,
+      "lawlessAgeLabel": "1d 1h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -595,7 +595,7 @@
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "2h",
+      "lawlessAgeLabel": "8h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -703,7 +703,7 @@
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 3,
-      "lawlessAgeLabel": "3d 8h",
+      "lawlessAgeLabel": "3d 15h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -811,7 +811,7 @@
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 3,
-      "lawlessAgeLabel": "3d 10h",
+      "lawlessAgeLabel": "3d 17h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -865,7 +865,7 @@
       "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": 2,
-      "lawlessAgeLabel": "2d 17h",
+      "lawlessAgeLabel": "2d 23h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -969,11 +969,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-03T00:50:24.148Z",
-      "suppressionPercentage": 14.75,
+      "suppressionPercentage": 16.75,
       "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 17h",
+      "lawlessAgeLabel": "1d 23h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1020,11 +1020,11 @@
       "isFob": false,
       "fobOriginId": 30045332,
       "fobOriginName": "Asakai",
-      "corruptionPercentage": 29.25,
-      "corruptionState": 2,
+      "corruptionPercentage": 40.75,
+      "corruptionState": 3,
       "corruptionDate": null,
-      "suppressionPercentage": 1.5,
-      "suppressionState": 0,
+      "suppressionPercentage": 10.5,
+      "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
@@ -1077,11 +1077,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-04T04:36:27.741Z",
-      "suppressionPercentage": 5,
+      "suppressionPercentage": 6,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "13h",
+      "lawlessAgeLabel": "19h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1128,10 +1128,10 @@
       "isFob": false,
       "fobOriginId": 30045332,
       "fobOriginName": "Asakai",
-      "corruptionPercentage": 47,
+      "corruptionPercentage": 60,
       "corruptionState": 3,
       "corruptionDate": null,
-      "suppressionPercentage": 24,
+      "suppressionPercentage": 29.5,
       "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -1171,10 +1171,10 @@
       }
     },
     {
-      "id": 30002760,
-      "name": "Manjonakko",
+      "id": 30045346,
+      "name": "Kedama",
       "sec": "Low-Sec",
-      "security": 0.334717371375999,
+      "security": 0.338464408401388,
       "faction": "guristas",
       "campaignId": 180,
       "campaignState": "ACTIVE",
@@ -1182,14 +1182,68 @@
       "isFob": false,
       "fobOriginId": 30045332,
       "fobOriginName": "Asakai",
-      "corruptionPercentage": 89.5,
-      "corruptionState": 4,
+      "corruptionPercentage": 5.5,
+      "corruptionState": 0,
       "corruptionDate": null,
-      "suppressionPercentage": 11.5,
-      "suppressionState": 1,
+      "suppressionPercentage": 0,
+      "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
+      "distances": {
+        "hek": {
+          "hubId": 30002053,
+          "hubName": "Hek",
+          "jumps": 13
+        },
+        "amarr": {
+          "hubId": 30002187,
+          "hubName": "Amarr",
+          "jumps": 14
+        },
+        "dodixie": {
+          "hubId": 30002659,
+          "hubName": "Dodixie",
+          "jumps": 9
+        },
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
+          "jumps": 5
+        },
+        "rens": {
+          "hubId": 30002510,
+          "hubName": "Rens",
+          "jumps": 18
+        }
+      },
+      "routeErrors": {},
+      "nearestHub": {
+        "hubId": 30000142,
+        "hubName": "Jita",
+        "jumps": 5
+      }
+    },
+    {
+      "id": 30002760,
+      "name": "Manjonakko",
+      "sec": "Low-Sec",
+      "security": 0.334717371375999,
+      "faction": "guristas",
+      "campaignId": 180,
+      "campaignState": "ACTIVE",
+      "isLawless": true,
+      "isFob": false,
+      "fobOriginId": 30045332,
+      "fobOriginName": "Asakai",
+      "corruptionPercentage": 100,
+      "corruptionState": 5,
+      "corruptionDate": "2026-12-04T21:13:35.490Z",
+      "suppressionPercentage": 13,
+      "suppressionState": 1,
+      "suppressionDate": null,
+      "lawlessAgeDays": 0,
+      "lawlessAgeLabel": "3h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1225,6 +1279,60 @@
       }
     },
     {
+      "id": 30003853,
+      "name": "Mercomesier",
+      "sec": "Low-Sec",
+      "security": 0.122967260983117,
+      "faction": "guristas",
+      "campaignId": 180,
+      "campaignState": "ACTIVE",
+      "isLawless": false,
+      "isFob": false,
+      "fobOriginId": 30045332,
+      "fobOriginName": "Asakai",
+      "corruptionPercentage": 0,
+      "corruptionState": 0,
+      "corruptionDate": null,
+      "suppressionPercentage": 0,
+      "suppressionState": 0,
+      "suppressionDate": null,
+      "lawlessAgeDays": null,
+      "lawlessAgeLabel": "-",
+      "distances": {
+        "amarr": {
+          "hubId": 30002187,
+          "hubName": "Amarr",
+          "jumps": 21
+        },
+        "dodixie": {
+          "hubId": 30002659,
+          "hubName": "Dodixie",
+          "jumps": 11
+        },
+        "hek": {
+          "hubId": 30002053,
+          "hubName": "Hek",
+          "jumps": 17
+        },
+        "rens": {
+          "hubId": 30002510,
+          "hubName": "Rens",
+          "jumps": 20
+        },
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
+          "jumps": 11
+        }
+      },
+      "routeErrors": {},
+      "nearestHub": {
+        "hubId": 30002659,
+        "hubName": "Dodixie",
+        "jumps": 11
+      }
+    },
+    {
       "id": 30045334,
       "name": "Mushikegi",
       "sec": "Low-Sec",
@@ -1239,11 +1347,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-03T15:53:18.872Z",
-      "suppressionPercentage": 6.25,
+      "suppressionPercentage": 9.25,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 2h",
+      "lawlessAgeLabel": "1d 8h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1286,18 +1394,18 @@
       "faction": "guristas",
       "campaignId": 180,
       "campaignState": "ACTIVE",
-      "isLawless": false,
+      "isLawless": true,
       "isFob": false,
       "fobOriginId": 30045332,
       "fobOriginName": "Asakai",
-      "corruptionPercentage": 96.13,
-      "corruptionState": 4,
-      "corruptionDate": null,
-      "suppressionPercentage": 52,
+      "corruptionPercentage": 100,
+      "corruptionState": 5,
+      "corruptionDate": "2026-12-04T19:10:33.196Z",
+      "suppressionPercentage": 55.75,
       "suppressionState": 3,
       "suppressionDate": null,
-      "lawlessAgeDays": null,
-      "lawlessAgeLabel": "-",
+      "lawlessAgeDays": 0,
+      "lawlessAgeLabel": "5h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1347,11 +1455,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-03T22:28:04.450Z",
-      "suppressionPercentage": 26.5,
+      "suppressionPercentage": 30.75,
       "suppressionState": 2,
       "suppressionDate": null,
-      "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "19h",
+      "lawlessAgeDays": 1,
+      "lawlessAgeLabel": "1d 1h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1398,10 +1506,10 @@
       "isFob": false,
       "fobOriginId": 30045332,
       "fobOriginName": "Asakai",
-      "corruptionPercentage": 39.85,
-      "corruptionState": 2,
+      "corruptionPercentage": 49.83,
+      "corruptionState": 3,
       "corruptionDate": null,
-      "suppressionPercentage": 41.25,
+      "suppressionPercentage": 45,
       "suppressionState": 3,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -1452,10 +1560,10 @@
       "isFob": false,
       "fobOriginId": 30045332,
       "fobOriginName": "Asakai",
-      "corruptionPercentage": 42.1,
+      "corruptionPercentage": 53.48,
       "corruptionState": 3,
       "corruptionDate": null,
-      "suppressionPercentage": 52,
+      "suppressionPercentage": 57.5,
       "suppressionState": 3,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -1502,18 +1610,18 @@
       "faction": "guristas",
       "campaignId": 180,
       "campaignState": "ACTIVE",
-      "isLawless": false,
+      "isLawless": true,
       "isFob": false,
       "fobOriginId": 30045332,
       "fobOriginName": "Asakai",
-      "corruptionPercentage": 90.5,
-      "corruptionState": 4,
-      "corruptionDate": null,
+      "corruptionPercentage": 100,
+      "corruptionState": 5,
+      "corruptionDate": "2026-12-04T19:47:44.617Z",
       "suppressionPercentage": 2,
       "suppressionState": 0,
       "suppressionDate": null,
-      "lawlessAgeDays": null,
-      "lawlessAgeLabel": "-",
+      "lawlessAgeDays": 0,
+      "lawlessAgeLabel": "4h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1560,15 +1668,20 @@
       "isFob": false,
       "fobOriginId": 30045332,
       "fobOriginName": "Asakai",
-      "corruptionPercentage": 1.5,
+      "corruptionPercentage": 4.75,
       "corruptionState": 0,
       "corruptionDate": null,
-      "suppressionPercentage": 0.25,
+      "suppressionPercentage": 5,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
       "distances": {
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
+          "jumps": 9
+        },
         "amarr": {
           "hubId": 30002187,
           "hubName": "Amarr",
@@ -1588,11 +1701,6 @@
           "hubId": 30002510,
           "hubName": "Rens",
           "jumps": 20
-        },
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 9
         }
       },
       "routeErrors": {},
@@ -1614,18 +1722,23 @@
       "isFob": false,
       "fobOriginId": 30045332,
       "fobOriginName": "Asakai",
-      "corruptionPercentage": 3,
-      "corruptionState": 0,
+      "corruptionPercentage": 10.75,
+      "corruptionState": 1,
       "corruptionDate": null,
-      "suppressionPercentage": 0,
+      "suppressionPercentage": 0.25,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
       "distances": {
-        "rens": {
-          "hubId": 30002510,
-          "hubName": "Rens",
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
+          "jumps": 8
+        },
+        "amarr": {
+          "hubId": 30002187,
+          "hubName": "Amarr",
           "jumps": 19
         },
         "dodixie": {
@@ -1638,15 +1751,10 @@
           "hubName": "Hek",
           "jumps": 16
         },
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
+        "rens": {
+          "hubId": 30002510,
+          "hubName": "Rens",
           "jumps": 19
-        },
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 8
         }
       },
       "routeErrors": {},
@@ -1668,10 +1776,10 @@
       "isFob": false,
       "fobOriginId": 30045332,
       "fobOriginName": "Asakai",
-      "corruptionPercentage": 15,
-      "corruptionState": 1,
+      "corruptionPercentage": 23,
+      "corruptionState": 2,
       "corruptionDate": null,
-      "suppressionPercentage": 0.25,
+      "suppressionPercentage": 7.75,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -1725,11 +1833,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-03T16:58:01.074Z",
-      "suppressionPercentage": 2.25,
+      "suppressionPercentage": 3.75,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 0h",
+      "lawlessAgeLabel": "1d 7h",
       "distances": {
         "jita": {
           "hubId": 30000142,
