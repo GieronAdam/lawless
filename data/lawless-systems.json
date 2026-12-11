@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T10:00:01.441Z",
+  "generatedAt": "2026-12-11T03:11:45.405Z",
   "source": "https://www.eveonline.com/api/warzone/insurgency",
   "hubs": [
     {
@@ -29,10 +29,10 @@
     }
   ],
   "stats": {
-    "systems": 29,
-    "lawlessNow": 10,
-    "cachedDistancesReused": 120,
-    "routeCalculatedNow": 25,
+    "systems": 30,
+    "lawlessNow": 12,
+    "cachedDistancesReused": 145,
+    "routeCalculatedNow": 5,
     "routeErrors": 0
   },
   "systems": [
@@ -48,8 +48,8 @@
       "isFob": false,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 50.25,
-      "corruptionState": 3,
+      "corruptionPercentage": 84,
+      "corruptionState": 4,
       "corruptionDate": null,
       "suppressionPercentage": 4,
       "suppressionState": 0,
@@ -102,10 +102,10 @@
       "isFob": false,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 9.25,
+      "corruptionPercentage": 9.5,
       "corruptionState": 0,
       "corruptionDate": null,
-      "suppressionPercentage": 5.5,
+      "suppressionPercentage": 6.5,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -156,15 +156,20 @@
       "isFob": false,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 1.5,
+      "corruptionPercentage": 4,
       "corruptionState": 0,
       "corruptionDate": null,
-      "suppressionPercentage": 0,
+      "suppressionPercentage": 5.5,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
       "distances": {
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
+          "jumps": 20
+        },
         "amarr": {
           "hubId": 30002187,
           "hubName": "Amarr",
@@ -179,11 +184,6 @@
           "hubId": 30002053,
           "hubName": "Hek",
           "jumps": 12
-        },
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 20
         },
         "rens": {
           "hubId": 30002510,
@@ -210,12 +210,12 @@
       "isFob": true,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 84.28,
+      "corruptionPercentage": 96.18,
       "corruptionState": 4,
       "corruptionDate": null,
-      "suppressionPercentage": 84,
-      "suppressionState": 4,
-      "suppressionDate": null,
+      "suppressionPercentage": 100,
+      "suppressionState": 5,
+      "suppressionDate": "2026-12-10T23:31:24.504Z",
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
       "distances": {
@@ -267,11 +267,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-08T12:22:54.221Z",
-      "suppressionPercentage": 31.25,
+      "suppressionPercentage": 39.75,
       "suppressionState": 2,
       "suppressionDate": null,
-      "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 21h",
+      "lawlessAgeDays": 2,
+      "lawlessAgeLabel": "2d 14h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -318,10 +318,10 @@
       "isFob": false,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 66.53,
-      "corruptionState": 3,
+      "corruptionPercentage": 76.5,
+      "corruptionState": 4,
       "corruptionDate": null,
-      "suppressionPercentage": 59.75,
+      "suppressionPercentage": 65,
       "suppressionState": 3,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -368,18 +368,18 @@
       "faction": "angels",
       "campaignId": 181,
       "campaignState": "ACTIVE",
-      "isLawless": false,
+      "isLawless": true,
       "isFob": false,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 57.25,
-      "corruptionState": 3,
-      "corruptionDate": null,
-      "suppressionPercentage": 3.5,
+      "corruptionPercentage": 100,
+      "corruptionState": 5,
+      "corruptionDate": "2026-12-11T00:31:42.631Z",
+      "suppressionPercentage": 4.5,
       "suppressionState": 0,
       "suppressionDate": null,
-      "lawlessAgeDays": null,
-      "lawlessAgeLabel": "-",
+      "lawlessAgeDays": 0,
+      "lawlessAgeLabel": "2h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -432,8 +432,8 @@
       "suppressionPercentage": 8,
       "suppressionState": 0,
       "suppressionDate": null,
-      "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "15h",
+      "lawlessAgeDays": 1,
+      "lawlessAgeLabel": "1d 8h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -483,11 +483,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-08T13:25:50.115Z",
-      "suppressionPercentage": 8.25,
-      "suppressionState": 0,
+      "suppressionPercentage": 12.25,
+      "suppressionState": 1,
       "suppressionDate": null,
-      "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 20h",
+      "lawlessAgeDays": 2,
+      "lawlessAgeLabel": "2d 13h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -534,39 +534,39 @@
       "isFob": false,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 0,
-      "corruptionState": 0,
+      "corruptionPercentage": 20.25,
+      "corruptionState": 2,
       "corruptionDate": null,
-      "suppressionPercentage": 0,
+      "suppressionPercentage": 0.25,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
       "distances": {
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
-          "jumps": 8
-        },
         "jita": {
           "hubId": 30000142,
           "hubName": "Jita",
           "jumps": 19
+        },
+        "amarr": {
+          "hubId": 30002187,
+          "hubName": "Amarr",
+          "jumps": 8
         },
         "dodixie": {
           "hubId": 30002659,
           "hubName": "Dodixie",
           "jumps": 10
         },
-        "rens": {
-          "hubId": 30002510,
-          "hubName": "Rens",
-          "jumps": 7
-        },
         "hek": {
           "hubId": 30002053,
           "hubName": "Hek",
           "jumps": 11
+        },
+        "rens": {
+          "hubId": 30002510,
+          "hubName": "Rens",
+          "jumps": 7
         }
       },
       "routeErrors": {},
@@ -588,10 +588,10 @@
       "isFob": false,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 40,
+      "corruptionPercentage": 68,
       "corruptionState": 3,
       "corruptionDate": null,
-      "suppressionPercentage": 11.5,
+      "suppressionPercentage": 12.5,
       "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -645,11 +645,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-08T09:02:17.111Z",
-      "suppressionPercentage": 17.25,
+      "suppressionPercentage": 19.75,
       "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": 2,
-      "lawlessAgeLabel": "2d 0h",
+      "lawlessAgeLabel": "2d 18h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -696,7 +696,7 @@
       "isFob": false,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 0,
+      "corruptionPercentage": 3.75,
       "corruptionState": 0,
       "corruptionDate": null,
       "suppressionPercentage": 0,
@@ -705,15 +705,15 @@
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
       "distances": {
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
-          "jumps": 9
-        },
         "jita": {
           "hubId": 30000142,
           "hubName": "Jita",
           "jumps": 19
+        },
+        "amarr": {
+          "hubId": 30002187,
+          "hubName": "Amarr",
+          "jumps": 9
         },
         "dodixie": {
           "hubId": 30002659,
@@ -750,10 +750,10 @@
       "isFob": false,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 5.75,
+      "corruptionPercentage": 7,
       "corruptionState": 0,
       "corruptionDate": null,
-      "suppressionPercentage": 0,
+      "suppressionPercentage": 1.25,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -810,8 +810,8 @@
       "suppressionPercentage": 21.75,
       "suppressionState": 2,
       "suppressionDate": null,
-      "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "20h",
+      "lawlessAgeDays": 1,
+      "lawlessAgeLabel": "1d 13h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -861,11 +861,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-09T09:41:01.026Z",
-      "suppressionPercentage": 1.75,
+      "suppressionPercentage": 3,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 0h",
+      "lawlessAgeLabel": "1d 17h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -912,11 +912,11 @@
       "isFob": false,
       "fobOriginId": 30004979,
       "fobOriginName": "Heydieles",
-      "corruptionPercentage": 45.98,
+      "corruptionPercentage": 61.38,
       "corruptionState": 3,
       "corruptionDate": null,
-      "suppressionPercentage": 67.5,
-      "suppressionState": 3,
+      "suppressionPercentage": 78,
+      "suppressionState": 4,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
@@ -966,12 +966,12 @@
       "isFob": false,
       "fobOriginId": 30004979,
       "fobOriginName": "Heydieles",
-      "corruptionPercentage": 21.33,
+      "corruptionPercentage": 31.48,
       "corruptionState": 2,
       "corruptionDate": null,
-      "suppressionPercentage": 86.5,
-      "suppressionState": 4,
-      "suppressionDate": null,
+      "suppressionPercentage": 100,
+      "suppressionState": 5,
+      "suppressionDate": "2026-12-10T15:25:53.590Z",
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
       "distances": {
@@ -1009,6 +1009,60 @@
       }
     },
     {
+      "id": 30005021,
+      "name": "Adrel",
+      "sec": "High-Sec",
+      "security": 0.552320423268324,
+      "faction": "guristas",
+      "campaignId": 182,
+      "campaignState": "ACTIVE",
+      "isLawless": false,
+      "isFob": false,
+      "fobOriginId": 30004979,
+      "fobOriginName": "Heydieles",
+      "corruptionPercentage": 10,
+      "corruptionState": 1,
+      "corruptionDate": null,
+      "suppressionPercentage": 0,
+      "suppressionState": 0,
+      "suppressionDate": null,
+      "lawlessAgeDays": null,
+      "lawlessAgeLabel": "-",
+      "distances": {
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
+          "jumps": 12
+        },
+        "amarr": {
+          "hubId": 30002187,
+          "hubName": "Amarr",
+          "jumps": 17
+        },
+        "dodixie": {
+          "hubId": 30002659,
+          "hubName": "Dodixie",
+          "jumps": 7
+        },
+        "hek": {
+          "hubId": 30002053,
+          "hubName": "Hek",
+          "jumps": 12
+        },
+        "rens": {
+          "hubId": 30002510,
+          "hubName": "Rens",
+          "jumps": 16
+        }
+      },
+      "routeErrors": {},
+      "nearestHub": {
+        "hubId": 30002659,
+        "hubName": "Dodixie",
+        "jumps": 7
+      }
+    },
+    {
       "id": 30005008,
       "name": "Aeschee",
       "sec": "Low-Sec",
@@ -1020,11 +1074,11 @@
       "isFob": false,
       "fobOriginId": 30004979,
       "fobOriginName": "Heydieles",
-      "corruptionPercentage": 0.5,
+      "corruptionPercentage": 1,
       "corruptionState": 0,
       "corruptionDate": null,
-      "suppressionPercentage": 8,
-      "suppressionState": 0,
+      "suppressionPercentage": 37.5,
+      "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
@@ -1034,15 +1088,15 @@
           "hubName": "Jita",
           "jumps": 12
         },
-        "dodixie": {
-          "hubId": 30002659,
-          "hubName": "Dodixie",
-          "jumps": 6
-        },
         "amarr": {
           "hubId": 30002187,
           "hubName": "Amarr",
           "jumps": 17
+        },
+        "dodixie": {
+          "hubId": 30002659,
+          "hubName": "Dodixie",
+          "jumps": 6
         },
         "hek": {
           "hubId": 30002053,
@@ -1070,18 +1124,18 @@
       "faction": "guristas",
       "campaignId": 182,
       "campaignState": "ACTIVE",
-      "isLawless": false,
+      "isLawless": true,
       "isFob": false,
       "fobOriginId": 30004979,
       "fobOriginName": "Heydieles",
-      "corruptionPercentage": 86.5,
-      "corruptionState": 4,
-      "corruptionDate": null,
-      "suppressionPercentage": 6,
+      "corruptionPercentage": 100,
+      "corruptionState": 5,
+      "corruptionDate": "2026-12-10T13:12:11.097Z",
+      "suppressionPercentage": 6.5,
       "suppressionState": 0,
       "suppressionDate": null,
-      "lawlessAgeDays": null,
-      "lawlessAgeLabel": "-",
+      "lawlessAgeDays": 0,
+      "lawlessAgeLabel": "13h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1131,11 +1185,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-09T21:09:40.913Z",
-      "suppressionPercentage": 26,
+      "suppressionPercentage": 36,
       "suppressionState": 2,
       "suppressionDate": null,
-      "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "12h",
+      "lawlessAgeDays": 1,
+      "lawlessAgeLabel": "1d 6h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1182,10 +1236,10 @@
       "isFob": false,
       "fobOriginId": 30004979,
       "fobOriginName": "Heydieles",
-      "corruptionPercentage": 4.25,
-      "corruptionState": 0,
+      "corruptionPercentage": 14.75,
+      "corruptionState": 1,
       "corruptionDate": null,
-      "suppressionPercentage": 20.75,
+      "suppressionPercentage": 39,
       "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -1236,12 +1290,12 @@
       "isFob": false,
       "fobOriginId": 30004979,
       "fobOriginName": "Heydieles",
-      "corruptionPercentage": 49.18,
+      "corruptionPercentage": 65.63,
       "corruptionState": 3,
       "corruptionDate": null,
-      "suppressionPercentage": 82.25,
-      "suppressionState": 4,
-      "suppressionDate": null,
+      "suppressionPercentage": 100,
+      "suppressionState": 5,
+      "suppressionDate": "2026-12-11T02:58:46.394Z",
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
       "distances": {
@@ -1293,11 +1347,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-09T14:41:41.278Z",
-      "suppressionPercentage": 4.75,
+      "suppressionPercentage": 5.5,
       "suppressionState": 0,
       "suppressionDate": null,
-      "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "19h",
+      "lawlessAgeDays": 1,
+      "lawlessAgeLabel": "1d 12h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1344,11 +1398,11 @@
       "isFob": false,
       "fobOriginId": 30004979,
       "fobOriginName": "Heydieles",
-      "corruptionPercentage": 52.5,
+      "corruptionPercentage": 67.23,
       "corruptionState": 3,
       "corruptionDate": null,
-      "suppressionPercentage": 31,
-      "suppressionState": 2,
+      "suppressionPercentage": 57,
+      "suppressionState": 3,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
@@ -1398,8 +1452,8 @@
       "isFob": false,
       "fobOriginId": 30004979,
       "fobOriginName": "Heydieles",
-      "corruptionPercentage": 20.25,
-      "corruptionState": 2,
+      "corruptionPercentage": 68.5,
+      "corruptionState": 3,
       "corruptionDate": null,
       "suppressionPercentage": 0,
       "suppressionState": 0,
@@ -1452,11 +1506,11 @@
       "isFob": false,
       "fobOriginId": 30004979,
       "fobOriginName": "Heydieles",
-      "corruptionPercentage": 1.75,
+      "corruptionPercentage": 8.5,
       "corruptionState": 0,
       "corruptionDate": null,
-      "suppressionPercentage": 9.5,
-      "suppressionState": 0,
+      "suppressionPercentage": 24.5,
+      "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
@@ -1465,6 +1519,11 @@
           "hubId": 30000142,
           "hubName": "Jita",
           "jumps": 7
+        },
+        "amarr": {
+          "hubId": 30002187,
+          "hubName": "Amarr",
+          "jumps": 16
         },
         "dodixie": {
           "hubId": 30002659,
@@ -1475,11 +1534,6 @@
           "hubId": 30002053,
           "hubName": "Hek",
           "jumps": 13
-        },
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
-          "jumps": 16
         },
         "rens": {
           "hubId": 30002510,
@@ -1509,11 +1563,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-09T17:29:17.337Z",
-      "suppressionPercentage": 12,
+      "suppressionPercentage": 15.75,
       "suppressionState": 1,
       "suppressionDate": null,
-      "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "16h",
+      "lawlessAgeDays": 1,
+      "lawlessAgeLabel": "1d 9h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1566,8 +1620,8 @@
       "suppressionPercentage": 7,
       "suppressionState": 0,
       "suppressionDate": null,
-      "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 7h",
+      "lawlessAgeDays": 2,
+      "lawlessAgeLabel": "2d 0h",
       "distances": {
         "jita": {
           "hubId": 30000142,
