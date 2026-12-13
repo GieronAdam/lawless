@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T01:58:57.620Z",
+  "generatedAt": "2026-12-13T15:48:50.442Z",
   "source": "https://www.eveonline.com/api/warzone/insurgency",
   "hubs": [
     {
@@ -29,10 +29,10 @@
     }
   ],
   "stats": {
-    "systems": 37,
-    "lawlessNow": 17,
-    "cachedDistancesReused": 175,
-    "routeCalculatedNow": 10,
+    "systems": 26,
+    "lawlessNow": 12,
+    "cachedDistancesReused": 105,
+    "routeCalculatedNow": 25,
     "routeErrors": 0
   },
   "systems": [
@@ -43,7 +43,7 @@
       "security": 0.386265072022067,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30003067,
@@ -54,8 +54,8 @@
       "suppressionPercentage": 14.25,
       "suppressionState": 1,
       "suppressionDate": null,
-      "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 16h",
+      "lawlessAgeDays": 2,
+      "lawlessAgeLabel": "2d 6h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -97,15 +97,15 @@
       "security": 0.385483820575927,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": false,
       "isFob": false,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 14,
-      "corruptionState": 1,
+      "corruptionPercentage": 18,
+      "corruptionState": 2,
       "corruptionDate": null,
-      "suppressionPercentage": 15.5,
+      "suppressionPercentage": 16,
       "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -151,20 +151,25 @@
       "security": 0.612691959383857,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": false,
       "isFob": false,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 0,
-      "corruptionState": 0,
+      "corruptionPercentage": 10.25,
+      "corruptionState": 1,
       "corruptionDate": null,
-      "suppressionPercentage": 0,
+      "suppressionPercentage": 2.5,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
       "distances": {
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
+          "jumps": 19
+        },
         "amarr": {
           "hubId": 30002187,
           "hubName": "Amarr",
@@ -184,11 +189,6 @@
           "hubId": 30002510,
           "hubName": "Rens",
           "jumps": 8
-        },
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 19
         }
       },
       "routeErrors": {},
@@ -205,19 +205,19 @@
       "security": 0.448846397094033,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
-      "isLawless": false,
+      "campaignState": "PIRATE_VICTORY",
+      "isLawless": true,
       "isFob": false,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 86.75,
-      "corruptionState": 4,
-      "corruptionDate": null,
+      "corruptionPercentage": 100,
+      "corruptionState": 5,
+      "corruptionDate": "2026-12-13T05:08:10.155Z",
       "suppressionPercentage": 7.25,
       "suppressionState": 0,
       "suppressionDate": null,
-      "lawlessAgeDays": null,
-      "lawlessAgeLabel": "-",
+      "lawlessAgeDays": 0,
+      "lawlessAgeLabel": "10h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -259,7 +259,7 @@
       "security": 0.370248587667823,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": false,
       "isFob": true,
       "fobOriginId": 30003067,
@@ -313,7 +313,7 @@
       "security": 0.440865678479918,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30003067,
@@ -321,11 +321,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-08T12:22:54.221Z",
-      "suppressionPercentage": 50.25,
+      "suppressionPercentage": 53.5,
       "suppressionState": 3,
       "suppressionDate": null,
-      "lawlessAgeDays": 4,
-      "lawlessAgeLabel": "4d 13h",
+      "lawlessAgeDays": 5,
+      "lawlessAgeLabel": "5d 3h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -367,7 +367,7 @@
       "security": 0.363480159478758,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": false,
       "isFob": false,
       "fobOriginId": 30003067,
@@ -421,7 +421,7 @@
       "security": 0.567863363808865,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30003067,
@@ -429,11 +429,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-11T00:31:42.631Z",
-      "suppressionPercentage": 13,
-      "suppressionState": 1,
+      "suppressionPercentage": 22,
+      "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": 2,
-      "lawlessAgeLabel": "2d 1h",
+      "lawlessAgeLabel": "2d 15h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -475,7 +475,7 @@
       "security": 0.383782713833377,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30003067,
@@ -487,7 +487,7 @@
       "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": 3,
-      "lawlessAgeLabel": "3d 7h",
+      "lawlessAgeLabel": "3d 21h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -529,7 +529,7 @@
       "security": 0.355271173817566,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30003067,
@@ -540,8 +540,8 @@
       "suppressionPercentage": 20.5,
       "suppressionState": 2,
       "suppressionDate": null,
-      "lawlessAgeDays": 4,
-      "lawlessAgeLabel": "4d 12h",
+      "lawlessAgeDays": 5,
+      "lawlessAgeLabel": "5d 2h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -583,13 +583,13 @@
       "security": 0.606669290454546,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": false,
       "isFob": false,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 40.5,
-      "corruptionState": 3,
+      "corruptionPercentage": 93.5,
+      "corruptionState": 4,
       "corruptionDate": null,
       "suppressionPercentage": 1,
       "suppressionState": 0,
@@ -637,7 +637,7 @@
       "security": 0.573906954973427,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30003067,
@@ -648,8 +648,8 @@
       "suppressionPercentage": 0.75,
       "suppressionState": 0,
       "suppressionDate": null,
-      "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "18h",
+      "lawlessAgeDays": 1,
+      "lawlessAgeLabel": "1d 8h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -691,7 +691,7 @@
       "security": 0.309656980826526,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30003067,
@@ -699,11 +699,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-11T20:08:19.117Z",
-      "suppressionPercentage": 16.75,
+      "suppressionPercentage": 18.75,
       "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 5h",
+      "lawlessAgeLabel": "1d 19h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -745,7 +745,7 @@
       "security": 0.366979769415516,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30003067,
@@ -756,8 +756,8 @@
       "suppressionPercentage": 21.75,
       "suppressionState": 2,
       "suppressionDate": null,
-      "lawlessAgeDays": 4,
-      "lawlessAgeLabel": "4d 16h",
+      "lawlessAgeDays": 5,
+      "lawlessAgeLabel": "5d 6h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -799,15 +799,15 @@
       "security": 0.54263467388725,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": false,
       "isFob": false,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 0.25,
-      "corruptionState": 0,
+      "corruptionPercentage": 3,
+      "corruptionState": 1,
       "corruptionDate": null,
-      "suppressionPercentage": 13.75,
+      "suppressionPercentage": 17.25,
       "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -853,13 +853,13 @@
       "security": 0.257302724757106,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": false,
       "isFob": false,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 42.25,
-      "corruptionState": 3,
+      "corruptionPercentage": 83.5,
+      "corruptionState": 4,
       "corruptionDate": null,
       "suppressionPercentage": 2.5,
       "suppressionState": 0,
@@ -907,19 +907,19 @@
       "security": 0.420527431194374,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
-      "isLawless": false,
+      "campaignState": "PIRATE_VICTORY",
+      "isLawless": true,
       "isFob": false,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 81.5,
-      "corruptionState": 4,
-      "corruptionDate": null,
-      "suppressionPercentage": 4.75,
+      "corruptionPercentage": 100,
+      "corruptionState": 5,
+      "corruptionDate": "2026-12-13T12:47:18.822Z",
+      "suppressionPercentage": 7.5,
       "suppressionState": 0,
       "suppressionDate": null,
-      "lawlessAgeDays": null,
-      "lawlessAgeLabel": "-",
+      "lawlessAgeDays": 0,
+      "lawlessAgeLabel": "3h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -961,15 +961,15 @@
       "security": 0.220429780096,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": false,
       "isFob": false,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 0,
-      "corruptionState": 0,
+      "corruptionPercentage": 1.25,
+      "corruptionState": 1,
       "corruptionDate": null,
-      "suppressionPercentage": 0,
+      "suppressionPercentage": 0.25,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -980,9 +980,9 @@
           "hubName": "Jita",
           "jumps": 18
         },
-        "hek": {
-          "hubId": 30002053,
-          "hubName": "Hek",
+        "amarr": {
+          "hubId": 30002187,
+          "hubName": "Amarr",
           "jumps": 10
         },
         "dodixie": {
@@ -990,9 +990,9 @@
           "hubName": "Dodixie",
           "jumps": 9
         },
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
+        "hek": {
+          "hubId": 30002053,
+          "hubName": "Hek",
           "jumps": 10
         },
         "rens": {
@@ -1015,13 +1015,13 @@
       "security": 0.327187962262672,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": false,
       "isFob": false,
       "fobOriginId": 30003067,
       "fobOriginName": "Huola",
-      "corruptionPercentage": 15.75,
-      "corruptionState": 1,
+      "corruptionPercentage": 24.5,
+      "corruptionState": 3,
       "corruptionDate": null,
       "suppressionPercentage": 0,
       "suppressionState": 0,
@@ -1069,7 +1069,7 @@
       "security": 0.453748685677619,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30003067,
@@ -1077,11 +1077,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-09T13:54:19.773Z",
-      "suppressionPercentage": 23,
+      "suppressionPercentage": 29,
       "suppressionState": 2,
       "suppressionDate": null,
-      "lawlessAgeDays": 3,
-      "lawlessAgeLabel": "3d 12h",
+      "lawlessAgeDays": 4,
+      "lawlessAgeLabel": "4d 1h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1123,7 +1123,7 @@
       "security": 0.279870936233633,
       "faction": "angels",
       "campaignId": 181,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30003067,
@@ -1131,11 +1131,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-09T09:41:01.026Z",
-      "suppressionPercentage": 4.5,
+      "suppressionPercentage": 6.5,
       "suppressionState": 0,
       "suppressionDate": null,
-      "lawlessAgeDays": 3,
-      "lawlessAgeLabel": "3d 16h",
+      "lawlessAgeDays": 4,
+      "lawlessAgeLabel": "4d 6h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1171,413 +1171,35 @@
       }
     },
     {
-      "id": 30004984,
-      "name": "Abune",
+      "id": 30002810,
+      "name": "Eranakko",
       "sec": "Low-Sec",
-      "security": 0.285634043869117,
+      "security": 0.324032565657082,
       "faction": "guristas",
-      "campaignId": 182,
-      "campaignState": "ANTI_PIRATE_VICTORY",
+      "campaignId": 183,
+      "campaignState": "FORECAST",
       "isLawless": false,
       "isFob": false,
-      "fobOriginId": 30004979,
-      "fobOriginName": "Heydieles",
-      "corruptionPercentage": 70.3,
-      "corruptionState": 4,
-      "corruptionDate": null,
-      "suppressionPercentage": 100,
-      "suppressionState": 5,
-      "suppressionDate": "2026-12-11T06:42:29.067Z",
-      "lawlessAgeDays": null,
-      "lawlessAgeLabel": "-",
-      "distances": {
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 8
-        },
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
-          "jumps": 17
-        },
-        "dodixie": {
-          "hubId": 30002659,
-          "hubName": "Dodixie",
-          "jumps": 6
-        },
-        "hek": {
-          "hubId": 30002053,
-          "hubName": "Hek",
-          "jumps": 12
-        },
-        "rens": {
-          "hubId": 30002510,
-          "hubName": "Rens",
-          "jumps": 15
-        }
-      },
-      "routeErrors": {},
-      "nearestHub": {
-        "hubId": 30002659,
-        "hubName": "Dodixie",
-        "jumps": 6
-      }
-    },
-    {
-      "id": 30004981,
-      "name": "Actee",
-      "sec": "High-Sec",
-      "security": 0.501464902507026,
-      "faction": "guristas",
-      "campaignId": 182,
-      "campaignState": "ANTI_PIRATE_VICTORY",
-      "isLawless": false,
-      "isFob": false,
-      "fobOriginId": 30004979,
-      "fobOriginName": "Heydieles",
-      "corruptionPercentage": 51.95,
-      "corruptionState": 3,
-      "corruptionDate": null,
-      "suppressionPercentage": 100,
-      "suppressionState": 5,
-      "suppressionDate": "2026-12-10T15:25:53.590Z",
-      "lawlessAgeDays": null,
-      "lawlessAgeLabel": "-",
-      "distances": {
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 9
-        },
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
-          "jumps": 18
-        },
-        "dodixie": {
-          "hubId": 30002659,
-          "hubName": "Dodixie",
-          "jumps": 6
-        },
-        "hek": {
-          "hubId": 30002053,
-          "hubName": "Hek",
-          "jumps": 12
-        },
-        "rens": {
-          "hubId": 30002510,
-          "hubName": "Rens",
-          "jumps": 15
-        }
-      },
-      "routeErrors": {},
-      "nearestHub": {
-        "hubId": 30002659,
-        "hubName": "Dodixie",
-        "jumps": 6
-      }
-    },
-    {
-      "id": 30005021,
-      "name": "Adrel",
-      "sec": "High-Sec",
-      "security": 0.552320423268324,
-      "faction": "guristas",
-      "campaignId": 182,
-      "campaignState": "ANTI_PIRATE_VICTORY",
-      "isLawless": true,
-      "isFob": false,
-      "fobOriginId": 30004979,
-      "fobOriginName": "Heydieles",
-      "corruptionPercentage": 100,
-      "corruptionState": 5,
-      "corruptionDate": "2026-12-12T10:13:17.359Z",
-      "suppressionPercentage": 1,
-      "suppressionState": 0,
-      "suppressionDate": null,
-      "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "15h",
-      "distances": {
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 12
-        },
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
-          "jumps": 17
-        },
-        "dodixie": {
-          "hubId": 30002659,
-          "hubName": "Dodixie",
-          "jumps": 7
-        },
-        "hek": {
-          "hubId": 30002053,
-          "hubName": "Hek",
-          "jumps": 12
-        },
-        "rens": {
-          "hubId": 30002510,
-          "hubName": "Rens",
-          "jumps": 16
-        }
-      },
-      "routeErrors": {},
-      "nearestHub": {
-        "hubId": 30002659,
-        "hubName": "Dodixie",
-        "jumps": 7
-      }
-    },
-    {
-      "id": 30005008,
-      "name": "Aeschee",
-      "sec": "Low-Sec",
-      "security": 0.156530491755742,
-      "faction": "guristas",
-      "campaignId": 182,
-      "campaignState": "ANTI_PIRATE_VICTORY",
-      "isLawless": false,
-      "isFob": false,
-      "fobOriginId": 30004979,
-      "fobOriginName": "Heydieles",
-      "corruptionPercentage": 6.08,
+      "fobOriginId": 30002809,
+      "fobOriginName": "Sujarento",
+      "corruptionPercentage": 0,
       "corruptionState": 0,
       "corruptionDate": null,
-      "suppressionPercentage": 100,
-      "suppressionState": 5,
-      "suppressionDate": "2026-12-12T05:53:36.607Z",
-      "lawlessAgeDays": null,
-      "lawlessAgeLabel": "-",
-      "distances": {
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 12
-        },
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
-          "jumps": 17
-        },
-        "dodixie": {
-          "hubId": 30002659,
-          "hubName": "Dodixie",
-          "jumps": 6
-        },
-        "hek": {
-          "hubId": 30002053,
-          "hubName": "Hek",
-          "jumps": 12
-        },
-        "rens": {
-          "hubId": 30002510,
-          "hubName": "Rens",
-          "jumps": 15
-        }
-      },
-      "routeErrors": {},
-      "nearestHub": {
-        "hubId": 30002659,
-        "hubName": "Dodixie",
-        "jumps": 6
-      }
-    },
-    {
-      "id": 30004983,
-      "name": "Amane",
-      "sec": "High-Sec",
-      "security": 0.552847850922951,
-      "faction": "guristas",
-      "campaignId": 182,
-      "campaignState": "ANTI_PIRATE_VICTORY",
-      "isLawless": false,
-      "isFob": false,
-      "fobOriginId": 30004979,
-      "fobOriginName": "Heydieles",
-      "corruptionPercentage": 2.5,
-      "corruptionState": 0,
-      "corruptionDate": null,
-      "suppressionPercentage": 90,
-      "suppressionState": 4,
-      "suppressionDate": null,
-      "lawlessAgeDays": null,
-      "lawlessAgeLabel": "-",
-      "distances": {
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 10
-        },
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
-          "jumps": 19
-        },
-        "dodixie": {
-          "hubId": 30002659,
-          "hubName": "Dodixie",
-          "jumps": 7
-        },
-        "hek": {
-          "hubId": 30002053,
-          "hubName": "Hek",
-          "jumps": 13
-        },
-        "rens": {
-          "hubId": 30002510,
-          "hubName": "Rens",
-          "jumps": 16
-        }
-      },
-      "routeErrors": {},
-      "nearestHub": {
-        "hubId": 30002659,
-        "hubName": "Dodixie",
-        "jumps": 7
-      }
-    },
-    {
-      "id": 30004973,
-      "name": "Caslemon",
-      "sec": "High-Sec",
-      "security": 0.578161938259864,
-      "faction": "guristas",
-      "campaignId": 182,
-      "campaignState": "ANTI_PIRATE_VICTORY",
-      "isLawless": true,
-      "isFob": false,
-      "fobOriginId": 30004979,
-      "fobOriginName": "Heydieles",
-      "corruptionPercentage": 100,
-      "corruptionState": 5,
-      "corruptionDate": "2026-12-10T13:12:11.097Z",
-      "suppressionPercentage": 8.5,
+      "suppressionPercentage": 0,
       "suppressionState": 0,
       "suppressionDate": null,
-      "lawlessAgeDays": 2,
-      "lawlessAgeLabel": "2d 12h",
-      "distances": {
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 11
-        },
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
-          "jumps": 17
-        },
-        "dodixie": {
-          "hubId": 30002659,
-          "hubName": "Dodixie",
-          "jumps": 6
-        },
-        "hek": {
-          "hubId": 30002053,
-          "hubName": "Hek",
-          "jumps": 12
-        },
-        "rens": {
-          "hubId": 30002510,
-          "hubName": "Rens",
-          "jumps": 15
-        }
-      },
-      "routeErrors": {},
-      "nearestHub": {
-        "hubId": 30002659,
-        "hubName": "Dodixie",
-        "jumps": 6
-      }
-    },
-    {
-      "id": 30004976,
-      "name": "Charmerout",
-      "sec": "High-Sec",
-      "security": 0.554920369345067,
-      "faction": "guristas",
-      "campaignId": 182,
-      "campaignState": "ANTI_PIRATE_VICTORY",
-      "isLawless": true,
-      "isFob": false,
-      "fobOriginId": 30004979,
-      "fobOriginName": "Heydieles",
-      "corruptionPercentage": 100,
-      "corruptionState": 5,
-      "corruptionDate": "2026-12-09T21:09:40.913Z",
-      "suppressionPercentage": 59,
-      "suppressionState": 3,
-      "suppressionDate": null,
-      "lawlessAgeDays": 3,
-      "lawlessAgeLabel": "3d 4h",
-      "distances": {
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 11
-        },
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
-          "jumps": 17
-        },
-        "dodixie": {
-          "hubId": 30002659,
-          "hubName": "Dodixie",
-          "jumps": 7
-        },
-        "hek": {
-          "hubId": 30002053,
-          "hubName": "Hek",
-          "jumps": 12
-        },
-        "rens": {
-          "hubId": 30002510,
-          "hubName": "Rens",
-          "jumps": 16
-        }
-      },
-      "routeErrors": {},
-      "nearestHub": {
-        "hubId": 30002659,
-        "hubName": "Dodixie",
-        "jumps": 7
-      }
-    },
-    {
-      "id": 30004985,
-      "name": "Deven",
-      "sec": "Low-Sec",
-      "security": 0.317772478577719,
-      "faction": "guristas",
-      "campaignId": 182,
-      "campaignState": "ANTI_PIRATE_VICTORY",
-      "isLawless": false,
-      "isFob": false,
-      "fobOriginId": 30004979,
-      "fobOriginName": "Heydieles",
-      "corruptionPercentage": 33.83,
-      "corruptionState": 2,
-      "corruptionDate": null,
-      "suppressionPercentage": 79.75,
-      "suppressionState": 5,
-      "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
       "distances": {
         "jita": {
           "hubId": 30000142,
           "hubName": "Jita",
-          "jumps": 7
+          "jumps": 6
         },
         "amarr": {
           "hubId": 30002187,
           "hubName": "Amarr",
-          "jumps": 16
+          "jumps": 15
         },
         "dodixie": {
           "hubId": 30002659,
@@ -1587,7 +1209,7 @@
         "hek": {
           "hubId": 30002053,
           "hubName": "Hek",
-          "jumps": 13
+          "jumps": 14
         },
         "rens": {
           "hubId": 30002510,
@@ -1599,39 +1221,93 @@
       "nearestHub": {
         "hubId": 30000142,
         "hubName": "Jita",
-        "jumps": 7
+        "jumps": 6
       }
     },
     {
-      "id": 30004980,
-      "name": "Fliet",
+      "id": 30002807,
+      "name": "Nagamanen",
       "sec": "Low-Sec",
-      "security": 0.345510552864609,
+      "security": 0.304725897655193,
       "faction": "guristas",
-      "campaignId": 182,
-      "campaignState": "ANTI_PIRATE_VICTORY",
+      "campaignId": 183,
+      "campaignState": "FORECAST",
       "isLawless": false,
       "isFob": false,
-      "fobOriginId": 30004979,
-      "fobOriginName": "Heydieles",
-      "corruptionPercentage": 70,
-      "corruptionState": 4,
+      "fobOriginId": 30002809,
+      "fobOriginName": "Sujarento",
+      "corruptionPercentage": 0,
+      "corruptionState": 0,
       "corruptionDate": null,
-      "suppressionPercentage": 100,
-      "suppressionState": 5,
-      "suppressionDate": "2026-12-11T02:58:46.394Z",
+      "suppressionPercentage": 0,
+      "suppressionState": 0,
+      "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
       "distances": {
         "jita": {
           "hubId": 30000142,
           "hubName": "Jita",
-          "jumps": 8
+          "jumps": 6
         },
         "amarr": {
           "hubId": 30002187,
           "hubName": "Amarr",
+          "jumps": 15
+        },
+        "hek": {
+          "hubId": 30002053,
+          "hubName": "Hek",
+          "jumps": 14
+        },
+        "dodixie": {
+          "hubId": 30002659,
+          "hubName": "Dodixie",
+          "jumps": 8
+        },
+        "rens": {
+          "hubId": 30002510,
+          "hubName": "Rens",
           "jumps": 17
+        }
+      },
+      "routeErrors": {},
+      "nearestHub": {
+        "hubId": 30000142,
+        "hubName": "Jita",
+        "jumps": 6
+      }
+    },
+    {
+      "id": 30002811,
+      "name": "Onatoh",
+      "sec": "Low-Sec",
+      "security": 0.296424982174447,
+      "faction": "guristas",
+      "campaignId": 183,
+      "campaignState": "FORECAST",
+      "isLawless": false,
+      "isFob": false,
+      "fobOriginId": 30002809,
+      "fobOriginName": "Sujarento",
+      "corruptionPercentage": 0,
+      "corruptionState": 0,
+      "corruptionDate": null,
+      "suppressionPercentage": 0,
+      "suppressionState": 0,
+      "suppressionDate": null,
+      "lawlessAgeDays": null,
+      "lawlessAgeLabel": "-",
+      "distances": {
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
+          "jumps": 6
+        },
+        "amarr": {
+          "hubId": 30002187,
+          "hubName": "Amarr",
+          "jumps": 15
         },
         "dodixie": {
           "hubId": 30002659,
@@ -1641,7 +1317,7 @@
         "hek": {
           "hubId": 30002053,
           "hubName": "Hek",
-          "jumps": 12
+          "jumps": 14
         },
         "rens": {
           "hubId": 30002510,
@@ -1651,257 +1327,36 @@
       },
       "routeErrors": {},
       "nearestHub": {
-        "hubId": 30002659,
-        "hubName": "Dodixie",
+        "hubId": 30000142,
+        "hubName": "Jita",
         "jumps": 6
       }
     },
     {
-      "id": 30004979,
-      "name": "Heydieles",
+      "id": 30002809,
+      "name": "Sujarento",
       "sec": "Low-Sec",
-      "security": 0.306625197910181,
+      "security": 0.311135690039648,
       "faction": "guristas",
-      "campaignId": 182,
-      "campaignState": "ANTI_PIRATE_VICTORY",
-      "isLawless": true,
+      "campaignId": 183,
+      "campaignState": "FORECAST",
+      "isLawless": false,
       "isFob": true,
-      "fobOriginId": 30004979,
-      "fobOriginName": "Heydieles",
-      "corruptionPercentage": 100,
-      "corruptionState": 5,
-      "corruptionDate": "2026-12-09T14:41:41.278Z",
-      "suppressionPercentage": 19.25,
-      "suppressionState": 1,
-      "suppressionDate": null,
-      "lawlessAgeDays": 3,
-      "lawlessAgeLabel": "3d 11h",
-      "distances": {
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 9
-        },
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
-          "jumps": 18
-        },
-        "dodixie": {
-          "hubId": 30002659,
-          "hubName": "Dodixie",
-          "jumps": 5
-        },
-        "hek": {
-          "hubId": 30002053,
-          "hubName": "Hek",
-          "jumps": 11
-        },
-        "rens": {
-          "hubId": 30002510,
-          "hubName": "Rens",
-          "jumps": 14
-        }
-      },
-      "routeErrors": {},
-      "nearestHub": {
-        "hubId": 30002659,
-        "hubName": "Dodixie",
-        "jumps": 5
-      }
-    },
-    {
-      "id": 30004999,
-      "name": "Ladistier",
-      "sec": "Low-Sec",
-      "security": 0.284999889311863,
-      "faction": "guristas",
-      "campaignId": 182,
-      "campaignState": "ANTI_PIRATE_VICTORY",
-      "isLawless": false,
-      "isFob": false,
-      "fobOriginId": 30004979,
-      "fobOriginName": "Heydieles",
-      "corruptionPercentage": 82.63,
-      "corruptionState": 4,
+      "fobOriginId": 30002809,
+      "fobOriginName": "Sujarento",
+      "corruptionPercentage": 0,
+      "corruptionState": 0,
       "corruptionDate": null,
-      "suppressionPercentage": 100,
-      "suppressionState": 5,
-      "suppressionDate": "2026-12-12T06:39:30.588Z",
-      "lawlessAgeDays": null,
-      "lawlessAgeLabel": "-",
-      "distances": {
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 11
-        },
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
-          "jumps": 18
-        },
-        "dodixie": {
-          "hubId": 30002659,
-          "hubName": "Dodixie",
-          "jumps": 5
-        },
-        "hek": {
-          "hubId": 30002053,
-          "hubName": "Hek",
-          "jumps": 11
-        },
-        "rens": {
-          "hubId": 30002510,
-          "hubName": "Rens",
-          "jumps": 14
-        }
-      },
-      "routeErrors": {},
-      "nearestHub": {
-        "hubId": 30002659,
-        "hubName": "Dodixie",
-        "jumps": 5
-      }
-    },
-    {
-      "id": 30004975,
-      "name": "Mesybier",
-      "sec": "High-Sec",
-      "security": 0.470378765572769,
-      "faction": "guristas",
-      "campaignId": 182,
-      "campaignState": "ANTI_PIRATE_VICTORY",
-      "isLawless": false,
-      "isFob": false,
-      "fobOriginId": 30004979,
-      "fobOriginName": "Heydieles",
-      "corruptionPercentage": 33.5,
-      "corruptionState": 2,
-      "corruptionDate": null,
-      "suppressionPercentage": 4.5,
-      "suppressionState": 1,
-      "suppressionDate": null,
-      "lawlessAgeDays": null,
-      "lawlessAgeLabel": "-",
-      "distances": {
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 12
-        },
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
-          "jumps": 18
-        },
-        "dodixie": {
-          "hubId": 30002659,
-          "hubName": "Dodixie",
-          "jumps": 5
-        },
-        "hek": {
-          "hubId": 30002053,
-          "hubName": "Hek",
-          "jumps": 11
-        },
-        "rens": {
-          "hubId": 30002510,
-          "hubName": "Rens",
-          "jumps": 14
-        }
-      },
-      "routeErrors": {},
-      "nearestHub": {
-        "hubId": 30002659,
-        "hubName": "Dodixie",
-        "jumps": 5
-      }
-    },
-    {
-      "id": 30005018,
-      "name": "Noghere",
-      "sec": "High-Sec",
-      "security": 0.680808731461797,
-      "faction": "guristas",
-      "campaignId": 182,
-      "campaignState": "ANTI_PIRATE_VICTORY",
-      "isLawless": true,
-      "isFob": false,
-      "fobOriginId": 30004979,
-      "fobOriginName": "Heydieles",
-      "corruptionPercentage": 100,
-      "corruptionState": 5,
-      "corruptionDate": "2026-12-11T10:37:19.787Z",
-      "suppressionPercentage": 1.25,
+      "suppressionPercentage": 0,
       "suppressionState": 0,
       "suppressionDate": null,
-      "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 15h",
-      "distances": {
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 12
-        },
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
-          "jumps": 17
-        },
-        "dodixie": {
-          "hubId": 30002659,
-          "hubName": "Dodixie",
-          "jumps": 7
-        },
-        "hek": {
-          "hubId": 30002053,
-          "hubName": "Hek",
-          "jumps": 12
-        },
-        "rens": {
-          "hubId": 30002510,
-          "hubName": "Rens",
-          "jumps": 16
-        }
-      },
-      "routeErrors": {},
-      "nearestHub": {
-        "hubId": 30002659,
-        "hubName": "Dodixie",
-        "jumps": 7
-      }
-    },
-    {
-      "id": 30045347,
-      "name": "Oinasiken",
-      "sec": "Low-Sec",
-      "security": 0.233713658496399,
-      "faction": "guristas",
-      "campaignId": 182,
-      "campaignState": "ANTI_PIRATE_VICTORY",
-      "isLawless": false,
-      "isFob": false,
-      "fobOriginId": 30004979,
-      "fobOriginName": "Heydieles",
-      "corruptionPercentage": 25.3,
-      "corruptionState": 2,
-      "corruptionDate": null,
-      "suppressionPercentage": 77.75,
-      "suppressionState": 5,
-      "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
       "distances": {
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 7
-        },
         "amarr": {
           "hubId": 30002187,
           "hubName": "Amarr",
-          "jumps": 16
+          "jumps": 14
         },
         "dodixie": {
           "hubId": 30002659,
@@ -1917,104 +1372,55 @@
           "hubId": 30002510,
           "hubName": "Rens",
           "jumps": 16
+        },
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
+          "jumps": 5
         }
       },
       "routeErrors": {},
       "nearestHub": {
         "hubId": 30000142,
         "hubName": "Jita",
-        "jumps": 7
+        "jumps": 5
       }
     },
     {
-      "id": 30005000,
-      "name": "Old Man Star",
+      "id": 30002813,
+      "name": "Tama",
       "sec": "Low-Sec",
-      "security": 0.335686588824539,
+      "security": 0.282555688333797,
       "faction": "guristas",
-      "campaignId": 182,
-      "campaignState": "ANTI_PIRATE_VICTORY",
-      "isLawless": true,
+      "campaignId": 183,
+      "campaignState": "FORECAST",
+      "isLawless": false,
       "isFob": false,
-      "fobOriginId": 30004979,
-      "fobOriginName": "Heydieles",
-      "corruptionPercentage": 100,
-      "corruptionState": 5,
-      "corruptionDate": "2026-12-09T17:29:17.337Z",
-      "suppressionPercentage": 23.75,
-      "suppressionState": 2,
+      "fobOriginId": 30002809,
+      "fobOriginName": "Sujarento",
+      "corruptionPercentage": 0,
+      "corruptionState": 0,
+      "corruptionDate": null,
+      "suppressionPercentage": 0,
+      "suppressionState": 0,
       "suppressionDate": null,
-      "lawlessAgeDays": 3,
-      "lawlessAgeLabel": "3d 8h",
+      "lawlessAgeDays": null,
+      "lawlessAgeLabel": "-",
       "distances": {
         "jita": {
           "hubId": 30000142,
           "hubName": "Jita",
-          "jumps": 10
-        },
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
-          "jumps": 17
-        },
-        "dodixie": {
-          "hubId": 30002659,
-          "hubName": "Dodixie",
           "jumps": 4
         },
-        "hek": {
-          "hubId": 30002053,
-          "hubName": "Hek",
-          "jumps": 10
-        },
-        "rens": {
-          "hubId": 30002510,
-          "hubName": "Rens",
-          "jumps": 13
-        }
-      },
-      "routeErrors": {},
-      "nearestHub": {
-        "hubId": 30002659,
-        "hubName": "Dodixie",
-        "jumps": 4
-      }
-    },
-    {
-      "id": 30004977,
-      "name": "Yvangier",
-      "sec": "Low-Sec",
-      "security": 0.397838452048622,
-      "faction": "guristas",
-      "campaignId": 182,
-      "campaignState": "ANTI_PIRATE_VICTORY",
-      "isLawless": true,
-      "isFob": false,
-      "fobOriginId": 30004979,
-      "fobOriginName": "Heydieles",
-      "corruptionPercentage": 100,
-      "corruptionState": 5,
-      "corruptionDate": "2026-12-09T02:59:13.192Z",
-      "suppressionPercentage": 24,
-      "suppressionState": 2,
-      "suppressionDate": null,
-      "lawlessAgeDays": 3,
-      "lawlessAgeLabel": "3d 22h",
-      "distances": {
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 10
-        },
         "amarr": {
           "hubId": 30002187,
           "hubName": "Amarr",
-          "jumps": 18
+          "jumps": 13
         },
         "dodixie": {
           "hubId": 30002659,
           "hubName": "Dodixie",
-          "jumps": 6
+          "jumps": 8
         },
         "hek": {
           "hubId": 30002053,
@@ -2024,14 +1430,14 @@
         "rens": {
           "hubId": 30002510,
           "hubName": "Rens",
-          "jumps": 15
+          "jumps": 17
         }
       },
       "routeErrors": {},
       "nearestHub": {
-        "hubId": 30002659,
-        "hubName": "Dodixie",
-        "jumps": 6
+        "hubId": 30000142,
+        "hubName": "Jita",
+        "jumps": 4
       }
     }
   ]
