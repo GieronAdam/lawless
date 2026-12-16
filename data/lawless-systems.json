@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T17:01:47.773Z",
+  "generatedAt": "2026-12-16T07:56:17.907Z",
   "source": "https://www.eveonline.com/api/warzone/insurgency",
   "hubs": [
     {
@@ -29,10 +29,10 @@
     }
   ],
   "stats": {
-    "systems": 14,
-    "lawlessNow": 0,
-    "cachedDistancesReused": 50,
-    "routeCalculatedNow": 20,
+    "systems": 19,
+    "lawlessNow": 1,
+    "cachedDistancesReused": 70,
+    "routeCalculatedNow": 25,
     "routeErrors": 0
   },
   "systems": [
@@ -48,10 +48,10 @@
       "isFob": false,
       "fobOriginId": 30002067,
       "fobOriginName": "Brin",
-      "corruptionPercentage": 25,
-      "corruptionState": 2,
+      "corruptionPercentage": 60.5,
+      "corruptionState": 3,
       "corruptionDate": null,
-      "suppressionPercentage": 0.25,
+      "suppressionPercentage": 3.75,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -102,10 +102,10 @@
       "isFob": true,
       "fobOriginId": 30002067,
       "fobOriginName": "Brin",
-      "corruptionPercentage": 29.25,
-      "corruptionState": 2,
+      "corruptionPercentage": 58.25,
+      "corruptionState": 3,
       "corruptionDate": null,
-      "suppressionPercentage": 0.25,
+      "suppressionPercentage": 3.5,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -156,10 +156,10 @@
       "isFob": false,
       "fobOriginId": 30002067,
       "fobOriginName": "Brin",
-      "corruptionPercentage": 2,
-      "corruptionState": 0,
+      "corruptionPercentage": 25,
+      "corruptionState": 2,
       "corruptionDate": null,
-      "suppressionPercentage": 0,
+      "suppressionPercentage": 0.5,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -199,6 +199,60 @@
       }
     },
     {
+      "id": 30002531,
+      "name": "Gerek",
+      "sec": "High-Sec",
+      "security": 0.732252143515203,
+      "faction": "angels",
+      "campaignId": 184,
+      "campaignState": "ACTIVE",
+      "isLawless": false,
+      "isFob": false,
+      "fobOriginId": 30002067,
+      "fobOriginName": "Brin",
+      "corruptionPercentage": 2.25,
+      "corruptionState": 0,
+      "corruptionDate": null,
+      "suppressionPercentage": 0,
+      "suppressionState": 0,
+      "suppressionDate": null,
+      "lawlessAgeDays": null,
+      "lawlessAgeLabel": "-",
+      "distances": {
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
+          "jumps": 16
+        },
+        "amarr": {
+          "hubId": 30002187,
+          "hubName": "Amarr",
+          "jumps": 17
+        },
+        "dodixie": {
+          "hubId": 30002659,
+          "hubName": "Dodixie",
+          "jumps": 14
+        },
+        "hek": {
+          "hubId": 30002053,
+          "hubName": "Hek",
+          "jumps": 7
+        },
+        "rens": {
+          "hubId": 30002510,
+          "hubName": "Rens",
+          "jumps": 8
+        }
+      },
+      "routeErrors": {},
+      "nearestHub": {
+        "hubId": 30002053,
+        "hubName": "Hek",
+        "jumps": 7
+      }
+    },
+    {
       "id": 30002560,
       "name": "Gultratren",
       "sec": "Low-Sec",
@@ -210,8 +264,8 @@
       "isFob": false,
       "fobOriginId": 30002067,
       "fobOriginName": "Brin",
-      "corruptionPercentage": 19,
-      "corruptionState": 1,
+      "corruptionPercentage": 56.5,
+      "corruptionState": 3,
       "corruptionDate": null,
       "suppressionPercentage": 0,
       "suppressionState": 0,
@@ -264,8 +318,8 @@
       "isFob": false,
       "fobOriginId": 30002067,
       "fobOriginName": "Brin",
-      "corruptionPercentage": 22,
-      "corruptionState": 2,
+      "corruptionPercentage": 67.25,
+      "corruptionState": 3,
       "corruptionDate": null,
       "suppressionPercentage": 0,
       "suppressionState": 0,
@@ -307,6 +361,168 @@
       }
     },
     {
+      "id": 30002559,
+      "name": "Ingunn",
+      "sec": "Low-Sec",
+      "security": 0.276795663484686,
+      "faction": "angels",
+      "campaignId": 184,
+      "campaignState": "ACTIVE",
+      "isLawless": false,
+      "isFob": false,
+      "fobOriginId": 30002067,
+      "fobOriginName": "Brin",
+      "corruptionPercentage": 0,
+      "corruptionState": 0,
+      "corruptionDate": null,
+      "suppressionPercentage": 0,
+      "suppressionState": 0,
+      "suppressionDate": null,
+      "lawlessAgeDays": null,
+      "lawlessAgeLabel": "-",
+      "distances": {
+        "amarr": {
+          "hubId": 30002187,
+          "hubName": "Amarr",
+          "jumps": 16
+        },
+        "dodixie": {
+          "hubId": 30002659,
+          "hubName": "Dodixie",
+          "jumps": 13
+        },
+        "hek": {
+          "hubId": 30002053,
+          "hubName": "Hek",
+          "jumps": 7
+        },
+        "rens": {
+          "hubId": 30002510,
+          "hubName": "Rens",
+          "jumps": 9
+        },
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
+          "jumps": 15
+        }
+      },
+      "routeErrors": {},
+      "nearestHub": {
+        "hubId": 30002053,
+        "hubName": "Hek",
+        "jumps": 7
+      }
+    },
+    {
+      "id": 30002061,
+      "name": "Ofstold",
+      "sec": "Low-Sec",
+      "security": 0.273964118869776,
+      "faction": "angels",
+      "campaignId": 184,
+      "campaignState": "ACTIVE",
+      "isLawless": false,
+      "isFob": false,
+      "fobOriginId": 30002067,
+      "fobOriginName": "Brin",
+      "corruptionPercentage": 1.75,
+      "corruptionState": 0,
+      "corruptionDate": null,
+      "suppressionPercentage": 0.5,
+      "suppressionState": 0,
+      "suppressionDate": null,
+      "lawlessAgeDays": null,
+      "lawlessAgeLabel": "-",
+      "distances": {
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
+          "jumps": 12
+        },
+        "amarr": {
+          "hubId": 30002187,
+          "hubName": "Amarr",
+          "jumps": 13
+        },
+        "dodixie": {
+          "hubId": 30002659,
+          "hubName": "Dodixie",
+          "jumps": 10
+        },
+        "hek": {
+          "hubId": 30002053,
+          "hubName": "Hek",
+          "jumps": 6
+        },
+        "rens": {
+          "hubId": 30002510,
+          "hubName": "Rens",
+          "jumps": 8
+        }
+      },
+      "routeErrors": {},
+      "nearestHub": {
+        "hubId": 30002053,
+        "hubName": "Hek",
+        "jumps": 6
+      }
+    },
+    {
+      "id": 30002534,
+      "name": "Rokofur",
+      "sec": "High-Sec",
+      "security": 0.618088558559596,
+      "faction": "angels",
+      "campaignId": 184,
+      "campaignState": "ACTIVE",
+      "isLawless": false,
+      "isFob": false,
+      "fobOriginId": 30002067,
+      "fobOriginName": "Brin",
+      "corruptionPercentage": 4.5,
+      "corruptionState": 0,
+      "corruptionDate": null,
+      "suppressionPercentage": 0,
+      "suppressionState": 0,
+      "suppressionDate": null,
+      "lawlessAgeDays": null,
+      "lawlessAgeLabel": "-",
+      "distances": {
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
+          "jumps": 15
+        },
+        "amarr": {
+          "hubId": 30002187,
+          "hubName": "Amarr",
+          "jumps": 16
+        },
+        "dodixie": {
+          "hubId": 30002659,
+          "hubName": "Dodixie",
+          "jumps": 13
+        },
+        "hek": {
+          "hubId": 30002053,
+          "hubName": "Hek",
+          "jumps": 8
+        },
+        "rens": {
+          "hubId": 30002510,
+          "hubName": "Rens",
+          "jumps": 9
+        }
+      },
+      "routeErrors": {},
+      "nearestHub": {
+        "hubId": 30002053,
+        "hubName": "Hek",
+        "jumps": 8
+      }
+    },
+    {
       "id": 30002062,
       "name": "Todifrauan",
       "sec": "Low-Sec",
@@ -318,11 +534,11 @@
       "isFob": false,
       "fobOriginId": 30002067,
       "fobOriginName": "Brin",
-      "corruptionPercentage": 45.5,
+      "corruptionPercentage": 60.75,
       "corruptionState": 3,
       "corruptionDate": null,
-      "suppressionPercentage": 7.5,
-      "suppressionState": 0,
+      "suppressionPercentage": 36.25,
+      "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
@@ -372,24 +588,29 @@
       "isFob": false,
       "fobOriginId": 30002809,
       "fobOriginName": "Sujarento",
-      "corruptionPercentage": 6.25,
-      "corruptionState": 0,
+      "corruptionPercentage": 10,
+      "corruptionState": 1,
       "corruptionDate": null,
-      "suppressionPercentage": 3,
+      "suppressionPercentage": 5.5,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
       "distances": {
-        "dodixie": {
-          "hubId": 30002659,
-          "hubName": "Dodixie",
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
           "jumps": 7
         },
         "amarr": {
           "hubId": 30002187,
           "hubName": "Amarr",
           "jumps": 16
+        },
+        "dodixie": {
+          "hubId": 30002659,
+          "hubName": "Dodixie",
+          "jumps": 7
         },
         "hek": {
           "hubId": 30002053,
@@ -400,17 +621,12 @@
           "hubId": 30002510,
           "hubName": "Rens",
           "jumps": 16
-        },
-        "jita": {
-          "hubId": 30000142,
-          "hubName": "Jita",
-          "jumps": 7
         }
       },
       "routeErrors": {},
       "nearestHub": {
-        "hubId": 30002659,
-        "hubName": "Dodixie",
+        "hubId": 30000142,
+        "hubName": "Jita",
         "jumps": 7
       }
     },
@@ -426,8 +642,8 @@
       "isFob": false,
       "fobOriginId": 30002809,
       "fobOriginName": "Sujarento",
-      "corruptionPercentage": 54.5,
-      "corruptionState": 3,
+      "corruptionPercentage": 81,
+      "corruptionState": 4,
       "corruptionDate": null,
       "suppressionPercentage": 3,
       "suppressionState": 0,
@@ -469,6 +685,60 @@
       }
     },
     {
+      "id": 30002806,
+      "name": "Hasmijaala",
+      "sec": "Low-Sec",
+      "security": 0.335828895889239,
+      "faction": "guristas",
+      "campaignId": 183,
+      "campaignState": "ACTIVE",
+      "isLawless": false,
+      "isFob": false,
+      "fobOriginId": 30002809,
+      "fobOriginName": "Sujarento",
+      "corruptionPercentage": 2.5,
+      "corruptionState": 0,
+      "corruptionDate": null,
+      "suppressionPercentage": 0,
+      "suppressionState": 0,
+      "suppressionDate": null,
+      "lawlessAgeDays": null,
+      "lawlessAgeLabel": "-",
+      "distances": {
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
+          "jumps": 7
+        },
+        "amarr": {
+          "hubId": 30002187,
+          "hubName": "Amarr",
+          "jumps": 16
+        },
+        "hek": {
+          "hubId": 30002053,
+          "hubName": "Hek",
+          "jumps": 15
+        },
+        "dodixie": {
+          "hubId": 30002659,
+          "hubName": "Dodixie",
+          "jumps": 9
+        },
+        "rens": {
+          "hubId": 30002510,
+          "hubName": "Rens",
+          "jumps": 18
+        }
+      },
+      "routeErrors": {},
+      "nearestHub": {
+        "hubId": 30000142,
+        "hubName": "Jita",
+        "jumps": 7
+      }
+    },
+    {
       "id": 30045346,
       "name": "Kedama",
       "sec": "Low-Sec",
@@ -480,7 +750,7 @@
       "isFob": false,
       "fobOriginId": 30002809,
       "fobOriginName": "Sujarento",
-      "corruptionPercentage": 1,
+      "corruptionPercentage": 5.75,
       "corruptionState": 0,
       "corruptionDate": null,
       "suppressionPercentage": 0,
@@ -534,11 +804,11 @@
       "isFob": false,
       "fobOriginId": 30002809,
       "fobOriginName": "Sujarento",
-      "corruptionPercentage": 21.5,
+      "corruptionPercentage": 34.25,
       "corruptionState": 2,
       "corruptionDate": null,
-      "suppressionPercentage": 12.5,
-      "suppressionState": 1,
+      "suppressionPercentage": 20,
+      "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
@@ -584,18 +854,18 @@
       "faction": "guristas",
       "campaignId": 183,
       "campaignState": "ACTIVE",
-      "isLawless": false,
+      "isLawless": true,
       "isFob": false,
       "fobOriginId": 30002809,
       "fobOriginName": "Sujarento",
-      "corruptionPercentage": 91.5,
-      "corruptionState": 4,
-      "corruptionDate": null,
+      "corruptionPercentage": 100,
+      "corruptionState": 5,
+      "corruptionDate": "2026-12-15T21:03:32.580Z",
       "suppressionPercentage": 1.5,
       "suppressionState": 0,
       "suppressionDate": null,
-      "lawlessAgeDays": null,
-      "lawlessAgeLabel": "-",
+      "lawlessAgeDays": 0,
+      "lawlessAgeLabel": "10h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -642,11 +912,11 @@
       "isFob": true,
       "fobOriginId": 30002809,
       "fobOriginName": "Sujarento",
-      "corruptionPercentage": 73.25,
+      "corruptionPercentage": 89.75,
       "corruptionState": 4,
       "corruptionDate": null,
-      "suppressionPercentage": 8.75,
-      "suppressionState": 0,
+      "suppressionPercentage": 16.25,
+      "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
@@ -696,10 +966,10 @@
       "isFob": false,
       "fobOriginId": 30002809,
       "fobOriginName": "Sujarento",
-      "corruptionPercentage": 5.25,
+      "corruptionPercentage": 7.25,
       "corruptionState": 0,
       "corruptionDate": null,
-      "suppressionPercentage": 2.75,
+      "suppressionPercentage": 5.25,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -750,8 +1020,8 @@
       "isFob": false,
       "fobOriginId": 30002809,
       "fobOriginName": "Sujarento",
-      "corruptionPercentage": 19.5,
-      "corruptionState": 1,
+      "corruptionPercentage": 45.5,
+      "corruptionState": 3,
       "corruptionDate": null,
       "suppressionPercentage": 1.5,
       "suppressionState": 0,
@@ -759,15 +1029,15 @@
       "lawlessAgeDays": null,
       "lawlessAgeLabel": "-",
       "distances": {
-        "amarr": {
-          "hubId": 30002187,
-          "hubName": "Amarr",
-          "jumps": 16
-        },
         "jita": {
           "hubId": 30000142,
           "hubName": "Jita",
           "jumps": 7
+        },
+        "amarr": {
+          "hubId": 30002187,
+          "hubName": "Amarr",
+          "jumps": 16
         },
         "dodixie": {
           "hubId": 30002659,
