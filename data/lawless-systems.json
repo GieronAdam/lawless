@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:00:11.406Z",
+  "generatedAt": "2026-12-27T08:33:46.376Z",
   "source": "https://www.eveonline.com/api/warzone/insurgency",
   "hubs": [
     {
@@ -29,10 +29,10 @@
     }
   ],
   "stats": {
-    "systems": 28,
-    "lawlessNow": 13,
+    "systems": 29,
+    "lawlessNow": 14,
     "cachedDistancesReused": 140,
-    "routeCalculatedNow": 0,
+    "routeCalculatedNow": 5,
     "routeErrors": 0
   },
   "systems": [
@@ -55,7 +55,7 @@
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 8h",
+      "lawlessAgeLabel": "1d 14h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -109,7 +109,7 @@
       "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 13h",
+      "lawlessAgeLabel": "1d 20h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -156,7 +156,7 @@
       "isFob": false,
       "fobOriginId": 30002514,
       "fobOriginName": "Bosboger",
-      "corruptionPercentage": 21.75,
+      "corruptionPercentage": 24.25,
       "corruptionState": 2,
       "corruptionDate": null,
       "suppressionPercentage": 7.5,
@@ -216,8 +216,8 @@
       "suppressionPercentage": 19.25,
       "suppressionState": 1,
       "suppressionDate": null,
-      "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 20h",
+      "lawlessAgeDays": 2,
+      "lawlessAgeLabel": "2d 3h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -264,10 +264,10 @@
       "isFob": false,
       "fobOriginId": 30002514,
       "fobOriginName": "Bosboger",
-      "corruptionPercentage": 1.25,
+      "corruptionPercentage": 2.75,
       "corruptionState": 0,
       "corruptionDate": null,
-      "suppressionPercentage": 6.75,
+      "suppressionPercentage": 8.75,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -368,18 +368,18 @@
       "faction": "angels",
       "campaignId": 186,
       "campaignState": "ACTIVE",
-      "isLawless": false,
+      "isLawless": true,
       "isFob": false,
       "fobOriginId": 30002514,
       "fobOriginName": "Bosboger",
-      "corruptionPercentage": 88.75,
-      "corruptionState": 4,
-      "corruptionDate": null,
+      "corruptionPercentage": 100,
+      "corruptionState": 5,
+      "corruptionDate": "2026-12-27T07:21:22.356Z",
       "suppressionPercentage": 2.5,
       "suppressionState": 0,
       "suppressionDate": null,
-      "lawlessAgeDays": null,
-      "lawlessAgeLabel": "-",
+      "lawlessAgeDays": 0,
+      "lawlessAgeLabel": "1h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -429,11 +429,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-25T15:04:16.251Z",
-      "suppressionPercentage": 8.5,
+      "suppressionPercentage": 9,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 10h",
+      "lawlessAgeLabel": "1d 17h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -486,8 +486,8 @@
       "suppressionPercentage": 18.5,
       "suppressionState": 1,
       "suppressionDate": null,
-      "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 20h",
+      "lawlessAgeDays": 2,
+      "lawlessAgeLabel": "2d 2h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -541,7 +541,7 @@
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "6h",
+      "lawlessAgeLabel": "12h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -588,10 +588,10 @@
       "isFob": false,
       "fobOriginId": 30002514,
       "fobOriginName": "Bosboger",
-      "corruptionPercentage": 14.75,
-      "corruptionState": 1,
+      "corruptionPercentage": 27,
+      "corruptionState": 2,
       "corruptionDate": null,
-      "suppressionPercentage": 0,
+      "suppressionPercentage": 0.5,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -645,11 +645,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-26T22:42:10.958Z",
-      "suppressionPercentage": 0.75,
+      "suppressionPercentage": 2.5,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "3h",
+      "lawlessAgeLabel": "9h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -696,7 +696,7 @@
       "isFob": false,
       "fobOriginId": 30002514,
       "fobOriginName": "Bosboger",
-      "corruptionPercentage": 1.75,
+      "corruptionPercentage": 4.25,
       "corruptionState": 0,
       "corruptionDate": null,
       "suppressionPercentage": 11.75,
@@ -750,10 +750,10 @@
       "isFob": false,
       "fobOriginId": 30002514,
       "fobOriginName": "Bosboger",
-      "corruptionPercentage": 4.75,
+      "corruptionPercentage": 5,
       "corruptionState": 0,
       "corruptionDate": null,
-      "suppressionPercentage": 12.25,
+      "suppressionPercentage": 13,
       "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -804,7 +804,7 @@
       "isFob": false,
       "fobOriginId": 30045352,
       "fobOriginName": "Nisuwa",
-      "corruptionPercentage": 10.25,
+      "corruptionPercentage": 12,
       "corruptionState": 1,
       "corruptionDate": null,
       "suppressionPercentage": 3,
@@ -847,6 +847,60 @@
       }
     },
     {
+      "id": 30045339,
+      "name": "Enaluri",
+      "sec": "Low-Sec",
+      "security": 0.327798024861379,
+      "faction": "guristas",
+      "campaignId": 185,
+      "campaignState": "ACTIVE",
+      "isLawless": false,
+      "isFob": false,
+      "fobOriginId": 30045352,
+      "fobOriginName": "Nisuwa",
+      "corruptionPercentage": 9.25,
+      "corruptionState": 0,
+      "corruptionDate": null,
+      "suppressionPercentage": 0,
+      "suppressionState": 0,
+      "suppressionDate": null,
+      "lawlessAgeDays": null,
+      "lawlessAgeLabel": "-",
+      "distances": {
+        "jita": {
+          "hubId": 30000142,
+          "hubName": "Jita",
+          "jumps": 10
+        },
+        "amarr": {
+          "hubId": 30002187,
+          "hubName": "Amarr",
+          "jumps": 19
+        },
+        "dodixie": {
+          "hubId": 30002659,
+          "hubName": "Dodixie",
+          "jumps": 11
+        },
+        "hek": {
+          "hubId": 30002053,
+          "hubName": "Hek",
+          "jumps": 13
+        },
+        "rens": {
+          "hubId": 30002510,
+          "hubName": "Rens",
+          "jumps": 16
+        }
+      },
+      "routeErrors": {},
+      "nearestHub": {
+        "hubId": 30000142,
+        "hubName": "Jita",
+        "jumps": 10
+      }
+    },
+    {
       "id": 30045341,
       "name": "Hallanen",
       "sec": "Low-Sec",
@@ -858,8 +912,8 @@
       "isFob": false,
       "fobOriginId": 30045352,
       "fobOriginName": "Nisuwa",
-      "corruptionPercentage": 34.5,
-      "corruptionState": 2,
+      "corruptionPercentage": 54.25,
+      "corruptionState": 3,
       "corruptionDate": null,
       "suppressionPercentage": 1,
       "suppressionState": 0,
@@ -912,10 +966,10 @@
       "isFob": false,
       "fobOriginId": 30045352,
       "fobOriginName": "Nisuwa",
-      "corruptionPercentage": 56.73,
+      "corruptionPercentage": 62.15,
       "corruptionState": 3,
       "corruptionDate": null,
-      "suppressionPercentage": 59.25,
+      "suppressionPercentage": 64,
       "suppressionState": 3,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -969,11 +1023,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-25T08:19:31.592Z",
-      "suppressionPercentage": 52.75,
+      "suppressionPercentage": 55.75,
       "suppressionState": 3,
       "suppressionDate": null,
-      "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 17h",
+      "lawlessAgeDays": 2,
+      "lawlessAgeLabel": "2d 0h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1020,8 +1074,8 @@
       "isFob": false,
       "fobOriginId": 30045352,
       "fobOriginName": "Nisuwa",
-      "corruptionPercentage": 16.25,
-      "corruptionState": 1,
+      "corruptionPercentage": 30.75,
+      "corruptionState": 2,
       "corruptionDate": null,
       "suppressionPercentage": 2.25,
       "suppressionState": 0,
@@ -1077,11 +1131,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-24T02:10:46.719Z",
-      "suppressionPercentage": 18,
+      "suppressionPercentage": 18.25,
       "suppressionState": 1,
       "suppressionDate": null,
-      "lawlessAgeDays": 2,
-      "lawlessAgeLabel": "2d 23h",
+      "lawlessAgeDays": 3,
+      "lawlessAgeLabel": "3d 6h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1185,11 +1239,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-23T08:45:44.291Z",
-      "suppressionPercentage": 26,
+      "suppressionPercentage": 28.75,
       "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": 3,
-      "lawlessAgeLabel": "3d 17h",
+      "lawlessAgeLabel": "3d 23h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1239,11 +1293,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-26T02:34:08.576Z",
-      "suppressionPercentage": 27.5,
+      "suppressionPercentage": 30,
       "suppressionState": 2,
       "suppressionDate": null,
-      "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "23h",
+      "lawlessAgeDays": 1,
+      "lawlessAgeLabel": "1d 5h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1290,10 +1344,10 @@
       "isFob": false,
       "fobOriginId": 30045352,
       "fobOriginName": "Nisuwa",
-      "corruptionPercentage": 66.23,
-      "corruptionState": 3,
+      "corruptionPercentage": 71.13,
+      "corruptionState": 4,
       "corruptionDate": null,
-      "suppressionPercentage": 54.75,
+      "suppressionPercentage": 67,
       "suppressionState": 3,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -1344,10 +1398,10 @@
       "isFob": false,
       "fobOriginId": 30045352,
       "fobOriginName": "Nisuwa",
-      "corruptionPercentage": 9.75,
-      "corruptionState": 0,
+      "corruptionPercentage": 12.5,
+      "corruptionState": 1,
       "corruptionDate": null,
-      "suppressionPercentage": 7,
+      "suppressionPercentage": 7.75,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -1401,11 +1455,11 @@
       "corruptionPercentage": 100,
       "corruptionState": 5,
       "corruptionDate": "2026-12-26T21:02:27.746Z",
-      "suppressionPercentage": 3.5,
+      "suppressionPercentage": 5.75,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "4h",
+      "lawlessAgeLabel": "11h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1452,10 +1506,10 @@
       "isFob": false,
       "fobOriginId": 30045352,
       "fobOriginName": "Nisuwa",
-      "corruptionPercentage": 17.75,
-      "corruptionState": 1,
+      "corruptionPercentage": 30.25,
+      "corruptionState": 2,
       "corruptionDate": null,
-      "suppressionPercentage": 7,
+      "suppressionPercentage": 7.5,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -1513,7 +1567,7 @@
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 2,
-      "lawlessAgeLabel": "2d 3h",
+      "lawlessAgeLabel": "2d 9h",
       "distances": {
         "jita": {
           "hubId": 30000142,
