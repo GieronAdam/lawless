@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:47:39.733Z",
+  "generatedAt": "2026-12-31T16:49:07.067Z",
   "source": "https://www.eveonline.com/api/warzone/insurgency",
   "hubs": [
     {
@@ -30,7 +30,7 @@
   ],
   "stats": {
     "systems": 39,
-    "lawlessNow": 19,
+    "lawlessNow": 20,
     "cachedDistancesReused": 195,
     "routeCalculatedNow": 0,
     "routeErrors": 0
@@ -43,7 +43,7 @@
       "security": 0.732447724631049,
       "faction": "angels",
       "campaignId": 186,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30002514,
@@ -55,7 +55,7 @@
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 5,
-      "lawlessAgeLabel": "5d 15h",
+      "lawlessAgeLabel": "5d 23h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -97,7 +97,7 @@
       "security": 0.558835698017025,
       "faction": "angels",
       "campaignId": 186,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30002514,
@@ -108,8 +108,8 @@
       "suppressionPercentage": 17.5,
       "suppressionState": 1,
       "suppressionDate": null,
-      "lawlessAgeDays": 5,
-      "lawlessAgeLabel": "5d 20h",
+      "lawlessAgeDays": 6,
+      "lawlessAgeLabel": "6d 4h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -151,7 +151,7 @@
       "security": 0.438761248111,
       "faction": "angels",
       "campaignId": 186,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30002514,
@@ -163,7 +163,7 @@
       "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 4h",
+      "lawlessAgeLabel": "1d 12h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -205,13 +205,13 @@
       "security": 0.385483820575927,
       "faction": "angels",
       "campaignId": 186,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": false,
       "isFob": false,
       "fobOriginId": 30002514,
       "fobOriginName": "Bosboger",
       "corruptionPercentage": 4.5,
-      "corruptionState": 0,
+      "corruptionState": 1,
       "corruptionDate": null,
       "suppressionPercentage": 10.75,
       "suppressionState": 1,
@@ -259,7 +259,7 @@
       "security": 0.324581804745487,
       "faction": "angels",
       "campaignId": 186,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": true,
       "fobOriginId": 30002514,
@@ -271,7 +271,7 @@
       "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": 6,
-      "lawlessAgeLabel": "6d 3h",
+      "lawlessAgeLabel": "6d 11h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -313,13 +313,13 @@
       "security": 0.411359588988721,
       "faction": "angels",
       "campaignId": 186,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": false,
       "isFob": false,
       "fobOriginId": 30002514,
       "fobOriginName": "Bosboger",
       "corruptionPercentage": 15.9,
-      "corruptionState": 1,
+      "corruptionState": 2,
       "corruptionDate": null,
       "suppressionPercentage": 59.5,
       "suppressionState": 3,
@@ -367,7 +367,7 @@
       "security": 0.478755802383134,
       "faction": "angels",
       "campaignId": 186,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": false,
       "isFob": false,
       "fobOriginId": 30002514,
@@ -421,7 +421,7 @@
       "security": 0.252871671481953,
       "faction": "angels",
       "campaignId": 186,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30002514,
@@ -433,7 +433,7 @@
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 4,
-      "lawlessAgeLabel": "4d 1h",
+      "lawlessAgeLabel": "4d 9h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -475,13 +475,13 @@
       "security": 0.124562880155755,
       "faction": "angels",
       "campaignId": 186,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": false,
       "isFob": false,
       "fobOriginId": 30002514,
       "fobOriginName": "Bosboger",
-      "corruptionPercentage": 8.75,
-      "corruptionState": 0,
+      "corruptionPercentage": 10.75,
+      "corruptionState": 2,
       "corruptionDate": null,
       "suppressionPercentage": 0,
       "suppressionState": 0,
@@ -529,7 +529,7 @@
       "security": 0.37679403765006,
       "faction": "angels",
       "campaignId": 186,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30002514,
@@ -540,8 +540,8 @@
       "suppressionPercentage": 19,
       "suppressionState": 1,
       "suppressionDate": null,
-      "lawlessAgeDays": 5,
-      "lawlessAgeLabel": "5d 17h",
+      "lawlessAgeDays": 6,
+      "lawlessAgeLabel": "6d 1h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -583,15 +583,15 @@
       "security": 0.396071220581493,
       "faction": "angels",
       "campaignId": 186,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": false,
       "isFob": false,
       "fobOriginId": 30002514,
       "fobOriginName": "Bosboger",
       "corruptionPercentage": 7,
-      "corruptionState": 0,
+      "corruptionState": 1,
       "corruptionDate": null,
-      "suppressionPercentage": 7.5,
+      "suppressionPercentage": 8.75,
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -637,7 +637,7 @@
       "security": 0.298558007040742,
       "faction": "angels",
       "campaignId": 186,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30002514,
@@ -649,7 +649,7 @@
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 0,
-      "lawlessAgeLabel": "8h",
+      "lawlessAgeLabel": "16h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -691,7 +691,7 @@
       "security": 0.34397383105912,
       "faction": "angels",
       "campaignId": 186,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30002514,
@@ -703,7 +703,7 @@
       "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": 6,
-      "lawlessAgeLabel": "6d 3h",
+      "lawlessAgeLabel": "6d 11h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -745,7 +745,7 @@
       "security": 0.438684256330258,
       "faction": "angels",
       "campaignId": 186,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30002514,
@@ -757,7 +757,7 @@
       "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": 4,
-      "lawlessAgeLabel": "4d 12h",
+      "lawlessAgeLabel": "4d 20h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -799,7 +799,7 @@
       "security": 0.228673658511228,
       "faction": "angels",
       "campaignId": 186,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30002514,
@@ -811,7 +811,7 @@
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 2,
-      "lawlessAgeLabel": "2d 12h",
+      "lawlessAgeLabel": "2d 20h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -853,7 +853,7 @@
       "security": 0.531568289512956,
       "faction": "angels",
       "campaignId": 186,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": true,
       "isFob": false,
       "fobOriginId": 30002514,
@@ -865,7 +865,7 @@
       "suppressionState": 0,
       "suppressionDate": null,
       "lawlessAgeDays": 4,
-      "lawlessAgeLabel": "4d 10h",
+      "lawlessAgeLabel": "4d 18h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -907,19 +907,19 @@
       "security": 0.154255674060006,
       "faction": "angels",
       "campaignId": 186,
-      "campaignState": "ACTIVE",
-      "isLawless": false,
+      "campaignState": "PIRATE_VICTORY",
+      "isLawless": true,
       "isFob": false,
       "fobOriginId": 30002514,
       "fobOriginName": "Bosboger",
-      "corruptionPercentage": 91.65,
-      "corruptionState": 4,
-      "corruptionDate": null,
+      "corruptionPercentage": 100,
+      "corruptionState": 5,
+      "corruptionDate": "2026-12-31T10:18:25.616Z",
       "suppressionPercentage": 40,
       "suppressionState": 3,
       "suppressionDate": null,
-      "lawlessAgeDays": null,
-      "lawlessAgeLabel": "-",
+      "lawlessAgeDays": 0,
+      "lawlessAgeLabel": "6h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -961,15 +961,15 @@
       "security": 0.379095938438127,
       "faction": "angels",
       "campaignId": 186,
-      "campaignState": "ACTIVE",
+      "campaignState": "PIRATE_VICTORY",
       "isLawless": false,
       "isFob": false,
       "fobOriginId": 30002514,
       "fobOriginName": "Bosboger",
       "corruptionPercentage": 15.15,
-      "corruptionState": 1,
+      "corruptionState": 2,
       "corruptionDate": null,
-      "suppressionPercentage": 88.75,
+      "suppressionPercentage": 91.25,
       "suppressionState": 4,
       "suppressionDate": null,
       "lawlessAgeDays": null,
@@ -1189,7 +1189,7 @@
       "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": 3,
-      "lawlessAgeLabel": "3d 0h",
+      "lawlessAgeLabel": "3d 8h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1351,7 +1351,7 @@
       "suppressionState": 4,
       "suppressionDate": null,
       "lawlessAgeDays": 6,
-      "lawlessAgeLabel": "6d 0h",
+      "lawlessAgeLabel": "6d 8h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1513,7 +1513,7 @@
       "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": 7,
-      "lawlessAgeLabel": "7d 6h",
+      "lawlessAgeLabel": "7d 14h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1675,7 +1675,7 @@
       "suppressionState": 3,
       "suppressionDate": null,
       "lawlessAgeDays": 8,
-      "lawlessAgeLabel": "8d 0h",
+      "lawlessAgeLabel": "8d 8h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1729,7 +1729,7 @@
       "suppressionState": 3,
       "suppressionDate": null,
       "lawlessAgeDays": 5,
-      "lawlessAgeLabel": "5d 6h",
+      "lawlessAgeLabel": "5d 14h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -1945,7 +1945,7 @@
       "suppressionState": 1,
       "suppressionDate": null,
       "lawlessAgeDays": 4,
-      "lawlessAgeLabel": "4d 11h",
+      "lawlessAgeLabel": "4d 19h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -2053,7 +2053,7 @@
       "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": 1,
-      "lawlessAgeLabel": "1d 6h",
+      "lawlessAgeLabel": "1d 14h",
       "distances": {
         "jita": {
           "hubId": 30000142,
@@ -2107,7 +2107,7 @@
       "suppressionState": 2,
       "suppressionDate": null,
       "lawlessAgeDays": 6,
-      "lawlessAgeLabel": "6d 10h",
+      "lawlessAgeLabel": "6d 18h",
       "distances": {
         "jita": {
           "hubId": 30000142,
